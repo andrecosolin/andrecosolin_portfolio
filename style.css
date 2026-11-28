@@ -1178,6 +1178,23 @@ ul { list-style: none; }
 .incident-continue { min-height: 44px; border-radius: 4px; background: #111827; color: #fff; box-shadow: none; }
 .incident-continue:hover { background: #374151; box-shadow: none; transform: none; }
 
+/* Final mobile alignment pass for the carousel and simulated error dialog. */
+.about-carousel-arrow { display: flex; align-items: center; justify-content: center; line-height: 1; font-family: Arial, sans-serif; }
+.about-carousel-dots { flex: 1 1 auto; }
+.incident-popup { padding-bottom: 24px; }
+.incident-popup h2 { max-width: 100%; overflow-wrap: anywhere; }
+.incident-popup .incident-message { margin-bottom: 0; }
+.incident-actions { border-top: 1px solid #e5e7eb; padding: 20px 28px 24px; }
+.incident-continue { display: block; margin: 0; }
+@media (max-width: 560px) {
+  .about-carousel-arrow { flex: 0 0 42px; width: 42px; height: 42px; }
+  .incident-card { width: calc(100% - 24px); }
+  .incident-popup { padding-bottom: 22px; }
+  .incident-popup h2 { font-size: 1.55rem; line-height: 1.16; }
+  .incident-actions { padding: 18px 20px 22px; }
+  .incident-continue { max-width: 100%; }
+}
+
 /* About carousel: short, intentional reading beats a wall of biography. */
 .about-carousel { min-height: 390px; padding: 26px 28px 22px; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; background: #151515; }
 .about-carousel:focus-visible { outline: 2px solid #38bdf8; outline-offset: 4px; }
