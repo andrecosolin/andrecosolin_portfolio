@@ -1177,6 +1177,34 @@ ul { list-style: none; }
 .incident-action-hint { flex-basis: 100%; margin: 0 0 9px; color: #64748b; font-size: .68rem; }
 .incident-continue { min-height: 44px; border-radius: 4px; background: #111827; color: #fff; box-shadow: none; }
 .incident-continue:hover { background: #374151; box-shadow: none; transform: none; }
+
+/* About carousel: short, intentional reading beats a wall of biography. */
+.about-carousel { min-height: 390px; padding: 26px 28px 22px; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; background: #151515; }
+.about-carousel:focus-visible { outline: 2px solid #38bdf8; outline-offset: 4px; }
+.about-carousel-top { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; margin-bottom: 28px; }
+.about-carousel-counter, .about-carousel-topic { color: #7dd3fc; font: 700 .63rem/1.2 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .12em; white-space: nowrap; }
+.about-carousel-topic { color: #77727d; text-align: right; }
+.about-carousel-progress { height: 2px; overflow: hidden; background: rgba(255,255,255,.1); }
+.about-carousel-progress span { display: block; width: 16.66%; height: 100%; background: #38bdf8; transition: width .25s ease; }
+.about-slides { min-height: 245px; }
+.about-slide { display: none; animation: about-slide-in .28s ease both; }
+.about-slide.is-active { display: block; }
+.about-slide p { max-width: 620px; color: #a7a3ad; font-size: 1.02rem; line-height: 1.75; }
+.about-slide p + p { margin-top: 22px; }
+.about-carousel-controls { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.08); }
+.about-carousel-arrow { display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid rgba(56,189,248,.28); border-radius: 50%; background: rgba(56,189,248,.06); color: #bae6fd; font-size: 1.05rem; cursor: pointer; transition: .2s ease; }
+.about-carousel-arrow:hover { border-color: #38bdf8; background: rgba(56,189,248,.14); transform: translateY(-2px); }
+.about-carousel-dots { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.about-carousel-dot { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 999px; background: #45424a; cursor: pointer; transition: .2s ease; }
+.about-carousel-dot.is-active { width: 24px; background: #38bdf8; }
+@keyframes about-slide-in { from { opacity: 0; transform: translateX(10px); } to { opacity: 1; transform: translateX(0); } }
+@media (max-width: 680px) {
+  .about-carousel { min-height: 430px; padding: 22px 20px 18px; }
+  .about-carousel-top { gap: 10px; margin-bottom: 22px; }
+  .about-carousel-topic { font-size: .54rem; }
+  .about-slides { min-height: 290px; }
+  .about-slide p { font-size: .96rem; line-height: 1.65; }
+}
 .incident-reveal { margin: 0 28px 28px; border-color: #cbd5e1; border-radius: 4px; background: #f8fafc; color: #334155; box-shadow: none; }
 .incident-demo--revealed .incident-card { border: 0; background: #fff; box-shadow: 0 18px 45px rgba(0,0,0,.38); }
 
