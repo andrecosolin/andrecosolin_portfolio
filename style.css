@@ -1195,6 +1195,38 @@ ul { list-style: none; }
   .incident-continue { max-width: 100%; }
 }
 
+/* Strategic positioning layer: authority, packaged offers and applied cases. */
+.authority-strip { position: relative; z-index: 1; border-top: 1px solid rgba(255,255,255,.08); border-bottom: 1px solid rgba(255,255,255,.08); background: #121212; }
+.authority-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.authority-item { display: flex; gap: 14px; min-height: 150px; padding: 28px 22px; border-right: 1px solid rgba(255,255,255,.08); }
+.authority-item:first-child { padding-left: 0; }
+.authority-item:last-child { padding-right: 0; border-right: 0; }
+.authority-index { color: #38bdf8; font: 700 .62rem/1 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .08em; }
+.authority-item strong { display: block; color: #e5e7eb; font-size: .92rem; letter-spacing: -.02em; }
+.authority-item p { margin-top: 9px; color: #8f8a96; font-size: .78rem; line-height: 1.55; }
+.authority-item--metric strong { color: #bae6fd; }
+.authority-item--metric p b { color: #7dd3fc; font-size: .92rem; }
+.project-group-label { margin: 0 0 20px; color: #7dd3fc; font: 700 .7rem/1.2 ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .14em; text-transform: uppercase; }
+.project-group-label--lab { margin-top: 64px; }
+.projeto-card--case { background: #151c20; border-color: rgba(56,189,248,.24); }
+.projeto-card--case:hover { background: #17252b; border-color: rgba(56,189,248,.6); }
+.case-result { display: flex; align-items: baseline; gap: 10px; margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(56,189,248,.16); }
+.case-result strong { color: #bae6fd; font-size: 1.02rem; }
+.case-result span { color: #7f8993; font-size: .72rem; }
+@media (max-width: 900px) {
+  .authority-grid { grid-template-columns: repeat(2, 1fr); }
+  .authority-item:nth-child(2) { border-right: 0; }
+  .authority-item:nth-child(-n + 2) { border-bottom: 1px solid rgba(255,255,255,.08); }
+  .authority-item:first-child { padding-left: 0; }
+  .authority-item:nth-child(3) { padding-left: 0; }
+}
+@media (max-width: 560px) {
+  .authority-grid { grid-template-columns: 1fr; }
+  .authority-item, .authority-item:first-child, .authority-item:nth-child(3), .authority-item:last-child { min-height: auto; padding: 20px 0; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+  .authority-item:last-child { border-bottom: 0; }
+  .project-group-label--lab { margin-top: 48px; }
+}
+
 /* About carousel: short, intentional reading beats a wall of biography. */
 .about-carousel { min-height: 390px; padding: 26px 28px 22px; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; background: #151515; }
 .about-carousel:focus-visible { outline: 2px solid #38bdf8; outline-offset: 4px; }
