@@ -1228,9 +1228,11 @@ ul { list-style: none; }
 }
 
 /* QA.bits commercial layer */
-.nav-logo { display: inline-flex; align-items: baseline; gap: 8px; }
+.nav-logo { display: inline-flex; align-items: center; gap: 8px; }
+.brand-logo-mark { display: inline-block; width: 30px; height: 30px; flex: 0 0 30px; border-radius: 8px; background-color: #fffaf1; background-image: url('qa-bits-logo.png'); background-repeat: no-repeat; background-size: 66px 66px; background-position: center -10px; box-shadow: 0 0 0 1px rgba(255,255,255,.16); }
 .nav-brand-main { color: #f8fafc; font-weight: 700; }
 .nav-brand-by { color: #7f8993; font-size: .65rem; font-weight: 500; letter-spacing: .04em; }
+.login-brand { gap: 10px; }
 .login-brand b { display: block; color: #172033; font-weight: 800; }
 .login-brand small { display: block; margin-top: 2px; color: #64748b; font-size: .65rem; font-weight: 500; }
 .incident-skip { display: block; margin: 12px auto 0; padding: 0; border: 0; background: none; color: #64748b; font: 600 .72rem/1.2 Inter, sans-serif; cursor: pointer; }
@@ -1280,6 +1282,7 @@ ul { list-style: none; }
 }
 @media (max-width: 560px) {
   .nav-logo { gap: 5px; }
+  .nav-logo .brand-logo-mark { width: 26px; height: 26px; flex-basis: 26px; background-size: 58px 58px; background-position: center -9px; }
   .nav-brand-by { font-size: .56rem; }
   .situacoes-grid, .processo-grid { grid-template-columns: 1fr; }
   .situacao-card, .processo-step { min-height: auto; padding: 22px; }
