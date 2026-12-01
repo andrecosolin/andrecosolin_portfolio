@@ -44,7 +44,7 @@
   <!-- INCIDENT SIMULATION: a quick QA experience before the portfolio -->
   <div class="incident-demo" id="incidentDemo" role="dialog" aria-modal="true" aria-labelledby="incidentTitle" aria-describedby="incidentMessage" hidden>
     <div class="incident-card">
-      <div class="login-brand"><span class="login-brand-mark">AC</span><span>André Cosolin</span></div>
+      <div class="login-brand"><span class="login-brand-mark">AC</span><span><b>QA.bits</b><small>by André Cosolin</small></span></div>
       <div class="incident-popup" aria-live="polite">
         <div class="incident-warning"><span class="incident-warning-icon">!</span><strong>TEMPORARY FAILURE</strong><span>The page did not respond.</span><b class="incident-warning-action">Recommended action: try again</b></div>
         <div class="incident-icon" aria-hidden="true">!</div>
@@ -59,6 +59,7 @@
       </div>
       <div class="incident-actions">
         <button class="btn btn-primary incident-continue" id="incidentContinue" type="button">Try again</button>
+        <button class="incident-skip" id="incidentSkip" type="button">Enter portfolio</button>
       </div>
     </div>
   </div>
@@ -74,7 +75,7 @@
   </div>
   <nav class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#hero" class="nav-logo">André Cosolin</a>
+      <a href="#hero" class="nav-logo"><span class="nav-brand-main">QA.bits</span><span class="nav-brand-by">by André Cosolin</span></a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -136,8 +137,8 @@
       <h1 class="hero-headline">Find the failure<br /><span class="line-2">before it costs a sale.</span></h1>
       <p class="hero-sub">I audit checkouts, Android apps, APIs and critical journeys before your customer finds the problem. In up to 5 business days, you get prioritized risks, reproducible evidence and a clear path to fix them.</p>
       <div class="hero-ctas">
-        <a href="#contact" class="btn btn-primary">Map the risks in my product</a>
-        <a href="#services" class="btn btn-outline">See what I receive</a>
+        <a href="#contact" class="btn btn-primary" data-track="hero_cta_click" data-track-location="hero-primary">Map the risks in my product</a>
+        <a href="#services" class="btn btn-outline" data-track="services_view" data-track-location="hero-secondary">See what I receive</a>
       </div>
       <div class="hero-stats">
         <div class="stat"><span class="stat-num">5+</span><span class="stat-label">years in QA</span></div>
@@ -250,6 +251,45 @@
     </div>
   </section>
 
+  <section class="section situacoes" id="situations">
+    <div class="container">
+      <div class="section-header"><span class="section-tag">When it makes sense</span><h2 class="section-title">Problems worth investigating</h2><p class="section-sub">If one of these situations feels familiar, a short audit can help separate perception from evidence.</p></div>
+      <div class="situacoes-grid">
+        <div class="situacao-card"><span>01</span><h3>Some users cannot log in</h3><p>Reports keep coming in, but nobody can reproduce the problem reliably.</p></div>
+        <div class="situacao-card"><span>02</span><h3>People stop before payment</h3><p>The funnel seems to work, but it is unclear where the journey loses momentum.</p></div>
+        <div class="situacao-card"><span>03</span><h3>A new release breaks on Android</h3><p>Behavior changes between devices, versions or usage conditions.</p></div>
+        <div class="situacao-card"><span>04</span><h3>An integration creates rework</h3><p>APIs return inconsistent data or errors arrive too late.</p></div>
+        <div class="situacao-card"><span>05</span><h3>The team ships without QA capacity</h3><p>Features move forward, but important flows do not get enough validation.</p></div>
+        <div class="situacao-card"><span>06</span><h3>Support keeps hearing the same reports</h3><p>The signals are there, but the investigation still lacks structure.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section processo" id="process">
+    <div class="container">
+      <div class="section-header"><span class="section-tag">How it works</span><h2 class="section-title">From context to diagnosis</h2><p class="section-sub">A short process, with agreed scope and clear communication at each step.</p></div>
+      <div class="processo-grid">
+        <div class="processo-step"><span>01</span><h3>Understand</h3><p>We discuss the product, its users and the flows that deserve attention.</p></div>
+        <div class="processo-step"><span>02</span><h3>Scope</h3><p>We align environments, access, limits, timing and deliverables.</p></div>
+        <div class="processo-step"><span>03</span><h3>Validate</h3><p>I investigate authorized behavior and record reproducible evidence.</p></div>
+        <div class="processo-step"><span>04</span><h3>Diagnose</h3><p>You receive prioritized risks, recommendations, limitations and next steps.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section entregavel" id="deliverable">
+    <div class="container entregavel-layout">
+      <div class="section-header"><span class="section-tag">See what you receive</span><h2 class="section-title">A diagnosis the team can use</h2><p class="section-sub">The result is not a loose bug list. It is organized information that helps product and engineering decide what to do first.</p></div>
+      <div class="report-demo" data-track="diagnostic_view" data-track-location="sample-report">
+        <div class="report-demo-head"><span>QA.bits / DEMONSTRATIVE DIAGNOSIS</span><b>EXAMPLE</b></div>
+        <div class="report-demo-summary"><span class="report-risk-mark">!</span><div><strong>High risk in checkout</strong><p>The flow allows the user to continue after an inconclusive payment response.</p></div><span class="report-priority">P1</span></div>
+        <div class="report-demo-grid"><div><small>Expected result</small><p>The user gets a clear confirmation or can try again.</p></div><div><small>Observed result</small><p>The screen stays in processing without explaining the next step.</p></div></div>
+        <details><summary>See the diagnosis structure</summary><ul><li>Executive summary and evaluated scope</li><li>Environment, flow and reproduction steps</li><li>Impact, priority and evidence</li><li>Recommendation, limitation and next step</li></ul></details>
+        <p class="report-disclaimer">Fictional example used to demonstrate the format. It does not represent client data.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section stack" id="tools">
     <div class="container">
       <div class="section-header"><span class="section-tag">Method</span><h2 class="section-title">Tools in service of decisions</h2><p class="section-sub">Analysis defines what needs to be validated. Exploration, APIs, automation and AI are means to turn risk into a clear decision.</p></div>
@@ -290,18 +330,31 @@
     </div>
   </section>
 
-  <section class="section contato" id="contact">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Contact</span><h2 class="section-title">Let's talk about<br /><span class="gradient-text">your product risk</span></h2><p class="section-sub">Tell me which product, journey or critical flow you want to protect. I help turn uncertainty into a clear, actionable diagnosis.</p></div>
-      <div class="contato-links-center">
-        <a href="https://wa.me/5516991077496" target="_blank" rel="noopener noreferrer" class="contact-link whatsapp">WhatsApp</a>
-        <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer" class="contact-link linkedin">LinkedIn</a>
-        <a href="mailto:andre.cosolin@gmail.com" class="contact-link email">Email</a>
+  <section class="section faq" id="faq">
+    <div class="container faq-layout">
+      <div class="section-header"><span class="section-tag">FAQ</span><h2 class="section-title">Questions worth answering early</h2></div>
+      <div class="faq-list">
+        <details><summary>Do I need an internal QA team to hire you?</summary><p>No. The diagnosis can support a product or engineering team that needs a focused and organized investigation.</p></details>
+        <details><summary>Do I need to share source code?</summary><p>Not necessarily. The scope can start with the flows available in the agreed environment. Code, logs or documentation are only used when useful and authorized.</p></details>
+        <details><summary>Does the service include fixing the issues?</summary><p>The focus is to identify, evidence, prioritize and recommend. Implementation remains with the team responsible for the product.</p></details>
+        <details><summary>How is the budget defined?</summary><p>I consider flows, environments, access, timing and investigation depth. The value is discussed after the initial context.</p></details>
+        <details><summary>Can I hire ongoing support?</summary><p>Yes. We can evaluate new releases, fix validation or a QA routine according to the need. That is discussed after the first scope.</p></details>
       </div>
     </div>
   </section>
 
-  <footer class="footer"><div class="container footer-inner"><a href="#hero" class="nav-logo">André Cosolin</a><p class="footer-location">Brazil · Remote support in Brazil and abroad</p><div class="footer-links"><a href="index.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/andrecosolin" target="_blank" rel="noopener noreferrer">GitHub</a></div><p class="footer-copy">© 2026 André Cosolin · QA consulting and critical flow audits</p></div></footer>
+  <section class="section contato" id="contact">
+    <div class="container">
+      <div class="section-header"><span class="section-tag">Contact</span><h2 class="section-title">Let's talk about<br /><span class="gradient-text">your product risk</span></h2><p class="section-sub">Tell me which product, journey or critical flow you want to protect. I help turn uncertainty into a clear, actionable diagnosis.</p></div>
+      <div class="contato-links-center">
+        <a href="https://wa.me/5516991077496?text=Hello%2C%20I%20found%20your%20work%20through%20the%20portfolio%20and%20would%20like%20to%20discuss%20validating%20a%20digital%20product." target="_blank" rel="noopener noreferrer" class="contact-link whatsapp" data-track="whatsapp_click" data-track-location="contact">WhatsApp</a>
+        <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer" class="contact-link linkedin" data-track="linkedin_click" data-track-location="contact">LinkedIn</a>
+        <a href="mailto:andre.cosolin@gmail.com" class="contact-link email" data-track="email_click" data-track-location="contact">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container footer-inner"><a href="#hero" class="nav-logo"><span class="nav-brand-main">QA.bits</span><span class="nav-brand-by">by André Cosolin</span></a><p class="footer-location">Brazil · Remote support in Brazil and abroad</p><div class="footer-links"><a href="index.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/andrecosolin" target="_blank" rel="noopener noreferrer">GitHub</a></div><p class="footer-copy">© 2026 André Cosolin · QA consulting and critical flow audits</p></div></footer>
   <script src="script.js"></script>
 </body>
 </html>

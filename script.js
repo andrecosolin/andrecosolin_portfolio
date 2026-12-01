@@ -25,6 +25,7 @@ window.addEventListener('scroll', () => {
 // um produto quebrado. Aparece na entrada e aguarda a recuperação automática.
 const incidentDemo = document.getElementById('incidentDemo');
 const incidentContinue = document.getElementById('incidentContinue');
+const incidentSkip = document.getElementById('incidentSkip');
 const incidentTitle = document.getElementById('incidentTitle');
 const incidentMessage = document.getElementById('incidentMessage');
 const incidentReveal = document.getElementById('incidentReveal');
@@ -57,6 +58,7 @@ if (incidentDemo) {
     if (incidentDemo.classList.contains('incident-demo--revealed')) closeIncident();
     else finishIncident();
   });
+  incidentSkip?.addEventListener('click', closeIncident);
   incidentDemo.addEventListener('keydown', (event) => {
     if (event.key === 'Escape') closeIncident();
   });
@@ -117,6 +119,19 @@ navLinks.querySelectorAll('a').forEach(link => {
     navLinks.classList.remove('open');
     navToggle.setAttribute('aria-expanded', false);
   });
+});
+
+// Preparação para analytics: só envia eventos se um provedor compatível estiver configurado.
+const trackEvent = (name, params = {}) => {
+  if (Array.isArray(window.dataLayer)) window.dataLayer.push({ event: name, ...params });
+  if (typeof window.gtag === 'function') window.gtag('event', name, params);
+};
+
+document.querySelectorAll('[data-track]').forEach((element) => {
+  element.addEventListener('click', () => trackEvent(element.dataset.track, {
+    location: element.dataset.trackLocation || 'page',
+    language: document.documentElement.lang
+  }));
 });
 
 // Scroll-reveal (Intersection Observer — no external lib)

@@ -50,7 +50,7 @@
   <!-- SIMULAÇÃO DE INCIDENTE: a experiência de QA acontece antes do portfólio -->
   <div class="incident-demo" id="incidentDemo" role="dialog" aria-modal="true" aria-labelledby="incidentTitle" aria-describedby="incidentMessage" hidden>
     <div class="incident-card">
-      <div class="login-brand"><span class="login-brand-mark">AC</span><span>André Cosolin</span></div>
+      <div class="login-brand"><span class="login-brand-mark">AC</span><span><b>QA.bits</b><small>por André Cosolin</small></span></div>
       <div class="incident-popup" aria-live="polite">
         <div class="incident-warning"><span class="incident-warning-icon">!</span><strong>FALHA TEMPORÁRIA</strong><span>A página não respondeu.</span><b class="incident-warning-action">Ação recomendada: tentar novamente</b></div>
         <div class="incident-icon" aria-hidden="true">!</div>
@@ -66,6 +66,7 @@
       </div>
       <div class="incident-actions">
         <button class="btn btn-primary incident-continue" id="incidentContinue" type="button">Tentar novamente</button>
+        <button class="incident-skip" id="incidentSkip" type="button">Entrar no portfólio</button>
       </div>
     </div>
   </div>
@@ -84,7 +85,7 @@
   <!-- NAV -->
   <nav class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#hero" class="nav-logo">André Cosolin</a>
+      <a href="#hero" class="nav-logo"><span class="nav-brand-main">QA.bits</span><span class="nav-brand-by">por André Cosolin</span></a>
       <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -158,8 +159,8 @@
       </p>
 
       <div class="hero-ctas">
-        <a href="#contato" class="btn btn-primary">Mapear os riscos do meu produto</a>
-        <a href="#servicos" class="btn btn-outline">Ver o que eu recebo</a>
+        <a href="#contato" class="btn btn-primary" data-track="hero_cta_click" data-track-location="hero-primary">Mapear os riscos do meu produto</a>
+        <a href="#servicos" class="btn btn-outline" data-track="services_view" data-track-location="hero-secondary">Ver o que eu recebo</a>
       </div>
 
       <div class="hero-stats">
@@ -347,6 +348,48 @@
           <p>Organizo cenários, ciclos, métricas e registros no Jira, Zephyr Scale ou Azure DevOps para dar previsibilidade ao processo de qualidade.</p>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- SITUAÇÕES -->
+  <section class="section situacoes" id="situacoes">
+    <div class="container">
+      <div class="section-header"><span class="section-tag">Quando faz sentido</span><h2 class="section-title">Problemas que merecem investigação</h2><p class="section-sub">Se uma destas situações parece familiar, uma auditoria curta pode ajudar a separar percepção de evidência.</p></div>
+      <div class="situacoes-grid">
+        <div class="situacao-card"><span>01</span><h3>O login falha para alguns usuários</h3><p>Relatos aparecem, mas ninguém consegue reproduzir com segurança.</p></div>
+        <div class="situacao-card"><span>02</span><h3>A compra para antes do pagamento</h3><p>O funil parece funcionar, mas há dúvidas sobre onde a jornada perde força.</p></div>
+        <div class="situacao-card"><span>03</span><h3>A versão nova quebra em Android</h3><p>O comportamento muda entre aparelhos, versões ou condições de uso.</p></div>
+        <div class="situacao-card"><span>04</span><h3>A integração gera retrabalho</h3><p>APIs retornam dados inconsistentes ou os erros chegam tarde demais.</p></div>
+        <div class="situacao-card"><span>05</span><h3>A equipe entrega sem capacidade de QA</h3><p>As funcionalidades avançam, mas os fluxos importantes ficam sem validação suficiente.</p></div>
+        <div class="situacao-card"><span>06</span><h3>O suporte está recebendo os mesmos relatos</h3><p>Os sinais existem, mas ainda falta uma investigação organizada.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section processo" id="processo">
+    <div class="container">
+      <div class="section-header"><span class="section-tag">Como funciona</span><h2 class="section-title">Do primeiro contexto ao diagnóstico</h2><p class="section-sub">Um processo curto, com escopo combinado e comunicação clara em cada etapa.</p></div>
+      <div class="processo-grid">
+        <div class="processo-step"><span>01</span><h3>Entendimento</h3><p>Conversamos sobre o produto, os usuários e os fluxos que merecem atenção.</p></div>
+        <div class="processo-step"><span>02</span><h3>Escopo</h3><p>Alinhamos ambientes, acessos, limites, prazo e o que será entregue.</p></div>
+        <div class="processo-step"><span>03</span><h3>Validação</h3><p>Investigo os comportamentos autorizados e registro evidências reproduzíveis.</p></div>
+        <div class="processo-step"><span>04</span><h3>Diagnóstico</h3><p>Você recebe riscos priorizados, recomendações, limitações e próximos passos.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTREGÁVEL -->
+  <section class="section entregavel" id="entregavel">
+    <div class="container entregavel-layout">
+      <div class="section-header"><span class="section-tag">Veja o que você recebe</span><h2 class="section-title">Um diagnóstico que a equipe consegue usar</h2><p class="section-sub">O resultado não é uma lista solta de bugs. É um registro organizado para ajudar produto e desenvolvimento a decidir o que fazer primeiro.</p></div>
+      <div class="report-demo" data-track="diagnostic_view" data-track-location="sample-report">
+        <div class="report-demo-head"><span>QA.bits / DIAGNÓSTICO DEMONSTRATIVO</span><b>EXEMPLO</b></div>
+        <div class="report-demo-summary"><span class="report-risk-mark">!</span><div><strong>Risco alto no checkout</strong><p>O fluxo permite avançar após uma resposta de pagamento inconclusiva.</p></div><span class="report-priority">P1</span></div>
+        <div class="report-demo-grid"><div><small>Resultado esperado</small><p>O usuário recebe uma confirmação clara ou pode tentar novamente.</p></div><div><small>Resultado observado</small><p>A tela permanece em processamento sem explicar o próximo passo.</p></div></div>
+        <details><summary>Ver estrutura do diagnóstico</summary><ul><li>Resumo executivo e escopo avaliado</li><li>Ambiente, fluxo e passos para reprodução</li><li>Impacto, prioridade e evidências</li><li>Recomendação, limitação e próximo passo</li></ul></details>
+        <p class="report-disclaimer">Exemplo fictício para demonstrar o formato. Não representa dados de cliente.</p>
       </div>
     </div>
   </section>
@@ -581,6 +624,19 @@
   </section>
 
   <!-- CONTATO -->
+  <section class="section faq" id="faq">
+    <div class="container faq-layout">
+      <div class="section-header"><span class="section-tag">Perguntas frequentes</span><h2 class="section-title">O que costuma ficar em aberto</h2></div>
+      <div class="faq-list">
+        <details><summary>Preciso ter uma equipe de QA para contratar?</summary><p>Não. O diagnóstico pode apoiar uma equipe de produto ou desenvolvimento que precisa de uma investigação pontual e organizada.</p></details>
+        <details><summary>Preciso disponibilizar o código-fonte?</summary><p>Não necessariamente. O escopo pode começar pelos fluxos acessíveis no ambiente combinado. Código, logs ou documentação só entram quando forem úteis e autorizados.</p></details>
+        <details><summary>O serviço inclui a correção dos problemas?</summary><p>O foco é identificar, evidenciar, priorizar e recomendar. A implementação da correção continua com a equipe responsável pelo produto.</p></details>
+        <details><summary>Como o orçamento é definido?</summary><p>Considero os fluxos, ambientes, acessos, prazo e profundidade da investigação. O valor é combinado depois do entendimento inicial.</p></details>
+        <details><summary>É possível contratar acompanhamento contínuo?</summary><p>Sim, podemos avaliar novas versões, validações de correção ou uma rotina de QA conforme a necessidade. Isso é discutido depois do primeiro escopo.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="section contato" id="contato">
     <div class="container">
       <div class="section-header">
@@ -592,12 +648,12 @@
       <div class="contato-links-center">
 
 
-          <a href="https://wa.me/5516991077496" target="_blank" rel="noopener noreferrer" class="contact-link whatsapp">
+          <a href="https://wa.me/5516991077496?text=Ol%C3%A1%2C%20conheci%20seu%20trabalho%20pelo%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20a%20valida%C3%A7%C3%A3o%20de%20um%20produto%20digital." target="_blank" rel="noopener noreferrer" class="contact-link whatsapp" data-track="whatsapp_click" data-track-location="contact">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             WhatsApp
           </a>
 
-          <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer" class="contact-link linkedin">
+          <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer" class="contact-link linkedin" data-track="linkedin_click" data-track-location="contact">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             LinkedIn
           </a>
@@ -607,7 +663,7 @@
             GitHub
           </a>
 
-          <a href="mailto:andre.cosolin@gmail.com" class="contact-link email">
+          <a href="mailto:andre.cosolin@gmail.com" class="contact-link email" data-track="email_click" data-track-location="contact">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
             E-mail
           </a>
