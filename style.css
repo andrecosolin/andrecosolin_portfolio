@@ -1293,6 +1293,20 @@ ul { list-style: none; }
   .report-demo-grid { grid-template-columns: 1fr; }
 }
 
+.incident-optional { border-top: 1px solid rgba(255,255,255,.08); border-bottom: 1px solid rgba(255,255,255,.08); background: #151515; }
+.incident-optional-inner { display: flex; align-items: center; justify-content: space-between; gap: 36px; padding-top: 48px; padding-bottom: 48px; }
+.incident-optional h2 { max-width: 620px; margin-top: 12px; color: #e5e7eb; font-size: clamp(1.3rem, 2.5vw, 1.8rem); letter-spacing: -.04em; }
+.incident-optional p { max-width: 620px; margin-top: 10px; color: #99949f; font-size: .88rem; line-height: 1.6; }
+.incident-optional .btn { flex: 0 0 auto; }
+.card-action { display: inline-block; margin-top: 22px; color: #7dd3fc; font-size: .78rem; font-weight: 700; }
+.card-action:hover { color: #e0f2fe; }
+.contact-link.instagram { border-color: rgba(236,72,153,.3); }
+.contact-link.instagram:hover { border-color: rgba(236,72,153,.7); background: rgba(236,72,153,.08); }
+@media (max-width: 680px) {
+  .incident-optional-inner { display: block; padding-top: 36px; padding-bottom: 36px; }
+  .incident-optional .btn { margin-top: 24px; }
+}
+
 /* About carousel: short, intentional reading beats a wall of biography. */
 .about-carousel { min-height: 390px; padding: 26px 28px 22px; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; background: #151515; }
 .about-carousel:focus-visible { outline: 2px solid #38bdf8; outline-offset: 4px; }

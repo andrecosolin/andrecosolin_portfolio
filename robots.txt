@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://andrecosolin.netlify.app/sitemap.xml
+Sitemap: https://qabits.netlify.app/sitemap.xml

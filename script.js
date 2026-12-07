@@ -26,6 +26,7 @@ window.addEventListener('scroll', () => {
 const incidentDemo = document.getElementById('incidentDemo');
 const incidentContinue = document.getElementById('incidentContinue');
 const incidentSkip = document.getElementById('incidentSkip');
+const incidentTrigger = document.getElementById('incidentTrigger');
 const incidentTitle = document.getElementById('incidentTitle');
 const incidentMessage = document.getElementById('incidentMessage');
 const incidentReveal = document.getElementById('incidentReveal');
@@ -49,11 +50,25 @@ if (incidentDemo) {
     clearTimeout(revealTimer);
     document.body.classList.remove('incident-open');
     incidentDemo.classList.add('is-closing');
-    window.setTimeout(() => incidentDemo.remove(), 260);
+    window.setTimeout(() => {
+      incidentDemo.hidden = true;
+      incidentDemo.classList.remove('is-closing', 'incident-demo--revealed');
+      incidentReveal.classList.remove('is-visible');
+      incidentContinue.hidden = false;
+      incidentContinue.textContent = document.documentElement.lang === 'en' ? 'Try again' : 'Tentar novamente';
+      incidentDemo.setAttribute('aria-hidden', 'true');
+      incidentTrigger?.focus();
+    }, 260);
   };
 
-  incidentDemo.hidden = false;
-  document.body.classList.add('incident-open');
+  const openIncident = () => {
+    incidentDemo.hidden = false;
+    incidentDemo.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('incident-open');
+    incidentContinue.focus();
+  };
+
+  incidentTrigger?.addEventListener('click', openIncident);
   incidentContinue.addEventListener('click', () => {
     if (incidentDemo.classList.contains('incident-demo--revealed')) closeIncident();
     else finishIncident();

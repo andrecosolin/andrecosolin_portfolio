@@ -32,6 +32,13 @@
 - Foram adicionadas autoridade, situações, processo, entregável demonstrativo e FAQ.
 - Eventos foram preparados sem enviar dados até que um provedor seja configurado.
 
+## Revisão final de 2026-12-07
+
+- A simulação deixou de abrir automaticamente e passou para uma demonstração opcional.
+- O endereço oficial considerado pelo código passou a ser `https://qabits.netlify.app/`.
+- O CTA secundário agora leva diretamente ao diagnóstico demonstrativo.
+- Instagram e mensagem pré-preenchida do WhatsApp foram alinhados à marca QA.bits.
+
 ## Limitações
 
 - Não foi configurado Google Analytics sem decisão sobre consentimento e propriedade da conta.
