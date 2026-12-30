@@ -2,6 +2,7 @@
 
 ## 2026-12-30
 
+- Visual retrô: letra de pixel, cantos em degrau e as letras Q e A desenhadas em bits. Rodapé só com o nome e os links.
 - Todos os exemplos saíram da página. O preço subiu para a primeira seção, ao lado da chamada.
 - Página simplificada: uma oferta (R$ 297), três situações, um achado de exemplo e três dúvidas. Saíram a auditoria de R$ 690 (segue na conversa), o quadro "faz sentido / não faz sentido" e o gráfico do Quality Score.
 - Página em português refeita em `index.html` e `qabits.css`, com foco em founders e software houses.
