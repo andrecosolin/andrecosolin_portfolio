@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-30
+
+- Página em português refeita em `index.html` e `qabits.css`, com foco em founders e software houses.
+- Ofertas piloto de R$ 297 e R$ 690 no lugar do catálogo de cinco serviços.
+- Removidos da página: simulação de erro 404, carrossel, lista de ferramentas, projetos e nomes de empregadores.
+- Página sem JavaScript. Os eventos de `ANALYTICS.md` deixam de existir na versão em português; nenhum provedor estava instalado.
+- Criados `llms.txt`, `logo-qabits.png` e `og-qabits.png`.
+- `index-en.html` mantém a oferta antiga, com `noindex`, fora do sitemap e sem link. `style.css` e `script.js` continuam porque ela os usa.
+
 ## 2026-12-07
 
 - A simulação deixou de abrir automaticamente e passou a ser uma demonstração opcional.

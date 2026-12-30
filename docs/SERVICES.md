@@ -1,25 +1,22 @@
 # Serviços
 
-## 01. Diagnóstico de risco e conversão
+Ofertas piloto aprovadas por André em 2026-12-30. São preços de lançamento, não tabela definitiva.
 
-Oferta principal. Até três fluxos críticos, conforme complexidade acordada, com validação funcional e exploratória, evidências reproduzíveis, riscos priorizados, recomendações e relatório final.
+## Um fluxo crítico: R$ 297
 
-Prazo de referência: até cinco dias úteis após acessos e escopo alinhados.
+- Relatório curto.
+- Prazo de 2 dias úteis depois do acesso.
+- Sem conversa longa e sem reteste completo.
 
-## 02. Auditoria exploratória e resiliência
+## Auditoria completa: R$ 690
 
-Cenários inesperados, estados inconsistentes, regressões, compatibilidade e condições adversas em ambientes autorizados.
+- Até três fluxos combinados.
+- Relatório priorizado, conversa de até 30 minutos e reteste dos críticos.
+- Prazo de 3 dias úteis depois do acesso.
+- Garantia: se não houver pelo menos três problemas reproduzíveis relevantes nos fluxos combinados, a segunda metade não é cobrada.
 
-## 03. Validação de APIs e integrações
+## Limites
 
-Contratos, payloads, regras de negócio, status codes, tratamento de erros e consistência entre sistemas. Não é pentest.
+Não é pentest, laudo de segurança nem certificação. Não inclui a correção. Não promete ausência de erros.
 
-## 04. Aceleração de QA com IA
-
-Seleção de cenários candidatos, dados de teste, scripts, revisão, validação e manutenção. IA é meio de produtividade, não substituto da análise.
-
-## 05. Governança e estruturação de QA
-
-Processos, estratégias, ciclos, métricas, rastreabilidade, priorização e organização de ferramentas.
-
-Os serviços 02 a 05 são complementares e podem evoluir para acompanhamento recorrente, sem criar uma nova oferta artificial.
+O catálogo anterior, com cinco serviços e prazo de 5 dias úteis, está no histórico do Git.

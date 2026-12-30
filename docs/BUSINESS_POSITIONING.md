@@ -6,13 +6,13 @@ QA.bits é uma consultoria de qualidade de software por André Cosolin. O foco �
 
 ## Oferta de entrada
 
-Diagnóstico de risco e conversão em até cinco dias úteis, conforme escopo, acessos e complexidade combinados.
+Um fluxo crítico por R$ 297 ou auditoria completa de até três fluxos por R$ 690, em preço piloto. Detalhes em `SERVICES.md`.
 
 O diagnóstico não é certificação completa nem garantia de ausência de falhas. Ele é uma investigação delimitada, com riscos priorizados, evidências e recomendações.
 
 ## Público prioritário
 
-Founders, CTOs, heads de tecnologia, produto, software houses, startups e empresas com produtos web, Android, APIs ou integrações.
+Founders que construíram um produto com IA e estão para cobrar, lançar ou mostrar para cliente. Software houses e estúdios que querem um olhar independente antes da entrega.
 
 ## Prova de confiança
 

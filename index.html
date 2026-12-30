@@ -2,699 +2,276 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Consultoria de QA para auditar fluxos críticos, diagnosticar riscos e evitar falhas em checkouts, apps Android e APIs. Diagnóstico em até 5 dias úteis." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QA Bits | Teste seu produto antes de cobrar por ele</title>
+  <meta name="description" content="André Cosolin, QA sênior, usa seu produto como um cliente usaria e mostra o que pode custar uma venda. Relatório com prova, a partir de R$ 297." />
   <link rel="canonical" href="https://qabits.netlify.app/" />
-  <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/" />
-  <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/index-en.html" />
-  <link rel="alternate" hreflang="x-default" href="https://qabits.netlify.app/" />
   <meta name="google-site-verification" content="0a6u-U_HS1AW7EAEq7D7ukA5fP4KlkNfljepVfi30XE" />
-  <title>QA.bits | Consultoria de Qualidade de Software</title>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "André Cosolin",
-      "url": "https://qabits.netlify.app/",
-      "jobTitle": "QA Engineer Sênior e Consultor de Qualidade",
-      "description": "Consultoria de QA, auditoria de fluxos críticos e diagnóstico de riscos para produtos digitais.",
-      "areaServed": "BR",
-      "sameAs": ["https://www.linkedin.com/in/andrecosolin/", "https://github.com/andrecosolin"]
-    }
-  </script>
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="logo-qabits.png" />
+  <link rel="apple-touch-icon" href="logo-qabits.png" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="QA Bits" />
   <meta property="og:url" content="https://qabits.netlify.app/" />
-  <meta property="og:title" content="QA.bits | Consultoria de Qualidade de Software" />
-  <meta property="og:description" content="Diagnóstico de riscos em fluxos críticos, checkouts, apps Android e APIs, com evidências reproduzíveis em até 5 dias úteis." />
-  <meta property="og:image" content="https://qabits.netlify.app/og-image.png" />
+  <meta property="og:title" content="Seu produto está pronto para alguém pagar por ele?" />
+  <meta property="og:description" content="Um olhar independente antes de cobrar, lançar ou entregar. Por André Cosolin, QA sênior." />
+  <meta property="og:image" content="https://qabits.netlify.app/og-qabits.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="André Cosolin, consultoria de QA e auditoria de fluxos críticos" />
+  <meta property="og:image:alt" content="QA Bits: seu produto está pronto para alguém pagar por ele?" />
   <meta property="og:locale" content="pt_BR" />
-  <meta property="og:locale:alternate" content="en_US" />
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="QA.bits | Consultoria de Qualidade de Software" />
-  <meta name="twitter:description" content="Diagnóstico de riscos em fluxos críticos, checkouts, apps Android e APIs, com evidências reproduzíveis em até 5 dias úteis." />
-  <meta name="twitter:image" content="https://qabits.netlify.app/og-image.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="qabits.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://qabits.netlify.app/#andre",
+        "name": "André Cosolin",
+        "jobTitle": "QA sênior",
+        "sameAs": ["https://www.linkedin.com/in/andrecosolin/", "https://github.com/andrecosolin"]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://qabits.netlify.app/#servico",
+        "name": "QA Bits",
+        "url": "https://qabits.netlify.app/",
+        "serviceType": "Teste independente de produtos digitais",
+        "description": "Teste de fluxos críticos feito por um QA sênior antes de cobrar, lançar ou entregar, com relatório priorizado e evidência reproduzível.",
+        "provider": { "@id": "https://qabits.netlify.app/#andre" },
+        "offers": [
+          { "@type": "Offer", "name": "Um fluxo crítico (preço piloto)", "price": "297.00", "priceCurrency": "BRL" },
+          { "@type": "Offer", "name": "Auditoria completa de até três fluxos (preço piloto)", "price": "690.00", "priceCurrency": "BRL" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 
-  <!-- SIMULAÇÃO DE INCIDENTE: a experiência de QA acontece antes do portfólio -->
-  <div class="incident-demo" id="incidentDemo" role="dialog" aria-modal="true" aria-labelledby="incidentTitle" aria-describedby="incidentMessage" hidden>
-    <div class="incident-card">
-      <div class="login-brand"><span class="brand-logo-mark" aria-hidden="true"></span><span><b>QA.bits</b><small>por André Cosolin</small></span></div>
-      <div class="incident-popup" aria-live="polite">
-        <div class="incident-warning"><span class="incident-warning-icon">!</span><strong>FALHA TEMPORÁRIA</strong><span>A página não respondeu.</span><b class="incident-warning-action">Ação recomendada: tentar novamente</b></div>
-        <div class="incident-icon" aria-hidden="true">!</div>
-        <p class="incident-kicker">Erro 404</p>
-        <h2 id="incidentTitle">Não foi possível carregar a vitrine</h2>
-        <p id="incidentMessage" class="incident-message">Tente novamente para continuar.</p>
+  <header class="top wrap">
+    <a class="brand" href="#conteudo" aria-label="QA Bits, início">
+      <img src="logo-qabits.png" width="40" height="40" alt="" />
+      <span>QA Bits</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#exemplo">Exemplo</a>
+      <a href="#precos">Preços</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <h1>Seu produto está pronto para alguém pagar por ele?</h1>
+        <p class="lead">Quem constrói não deveria ser o único a testar. Eu uso o produto como um cliente de verdade usaria e mostro o que pode custar uma venda, antes que o primeiro cliente descubra.</p>
+        <a class="btn" href="https://wa.me/5516997031879?text=Ol%C3%A1%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits%20e%20quero%20conversar%20sobre%20um%20produto%20que%20estou%20para%20cobrar%2C%20lan%C3%A7ar%20ou%20entregar." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+        <p class="by">André Cosolin, QA sênior. É comigo que você fala e sou eu quem testa.</p>
       </div>
+      <figure class="clash">
+        <div class="seen">
+          <p>O cliente aceitou</p>
+          <strong>R$&nbsp;1.200,00</strong>
+        </div>
+        <div class="real">
+          <p>O sistema registrou</p>
+          <strong>R$&nbsp;1.020,00</strong>
+        </div>
+        <figcaption><b>R$&nbsp;180,00 a menos e nenhum aviso na tela.</b> Cena ilustrativa, com valores fictícios.</figcaption>
+      </figure>
+    </section>
 
-      <div class="incident-reveal" id="incidentReveal" aria-live="polite">
-        <strong>Era uma simulação.</strong>
-        <p>Mas a sensação de encontrar algo quebrado é bem real.</p>
-        <span>Você acabou de sentir o que um usuário sente quando um produto falha sem explicar o que aconteceu. É justamente esse tipo de experiência que eu ajudo a evitar.</span>
-      </div>
-      <div class="incident-actions">
-        <button class="btn btn-primary incident-continue" id="incidentContinue" type="button">Tentar novamente</button>
-        <button class="incident-skip" id="incidentSkip" type="button">Entrar no portfólio</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="scroll-bug" id="scrollBug" aria-hidden="true">
-    <span class="scroll-bug-label">BUG_ON_THE_MOVE</span>
-    <svg viewBox="0 0 90 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M45 19v-8M38 13l-7-6M52 13l7-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-      <ellipse cx="45" cy="37" rx="16" ry="21" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-width="2" />
-      <circle cx="39" cy="30" r="2.5" fill="currentColor" /><circle cx="51" cy="30" r="2.5" fill="currentColor" />
-      <path d="M29 29 15 21M28 39 10 39M30 49 16 58M61 29l14-8M62 39l18 0M60 49l14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-      <path class="scroll-bug-legs" d="M37 20v34M45 17v40M53 20v34" stroke="#FB7185" stroke-width="1.5" stroke-linecap="round" opacity=".8" />
-    </svg>
-  </div>
-
-  <!-- NAV -->
-  <nav class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#hero" class="nav-logo"><span class="brand-logo-mark" aria-hidden="true"></span><span class="nav-brand-main">QA.bits</span><span class="nav-brand-by">por André Cosolin</span></a>
-      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#diferenciais">Diferenciais</a></li>
-        <li><a href="#projetos">Projetos</a></li>
-        <li><a href="index-en.html" lang="en" hreflang="en">English</a></li>
-        <li><a href="#contato" class="btn btn-sm btn-primary">Contato</a></li>
+    <section class="wrap scenes" aria-labelledby="t-cenas">
+      <h2 id="t-cenas">Para quem construiu, está tudo funcionando</h2>
+      <p class="intro">Você conhece o caminho certo e passa por ele sem pensar. O cliente chega por outro lado, com outro celular e sem ninguém para explicar.</p>
+      <ul>
+        <li>
+          <h3>O link abre para você. Para o cliente, não.</h3>
+          <p>Você estava logado quando testou. Ele toca na proposta, encontra uma tela de erro e talvez nem avise.</p>
+        </li>
+        <li>
+          <h3>O valor aceito não é o valor registrado.</h3>
+          <p>O desconto aparece uma vez, some ou entra em dobro. A diferença vira discussão com o cliente ou sai do seu bolso.</p>
+        </li>
+        <li>
+          <h3>A cobrança saiu sem ninguém confirmar.</h3>
+          <p>Faltou uma etapa entre o toque no botão e o cartão. O contato seguinte é um pedido de estorno.</p>
+        </li>
+        <li>
+          <h3>Um usuário abriu os dados de outro.</h3>
+          <p>Bastou mudar um número no endereço da página. Depois disso, explicar que foi um detalhe técnico não resolve.</p>
+        </li>
+        <li>
+          <h3>O pagamento entrou. O acesso não liberou.</h3>
+          <p>Seu painel mostra uma venda. Do outro lado, alguém pagou e continua trancado para fora.</p>
+        </li>
       </ul>
-    </div>
-  </nav>
+      <p class="note">Situações ilustrativas. Nenhuma delas descreve um cliente da QA Bits.</p>
+    </section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-grid"></div>
-
-    <div class="container hero-inner">
-      <div class="hero-break-visual" aria-hidden="true">
-        <span class="bug-tag bug-tag--one">BUG_500</span>
-        <span class="bug-tag bug-tag--two">AUTH_401</span>
-        <span class="bug-tag bug-tag--three">UI_021</span>
-        <span class="bug-tag bug-tag--four">API_422</span>
-        <svg viewBox="0 0 520 430" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="brokenPanel" x1="60" y1="50" x2="420" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8" stop-opacity=".2" /><stop offset="1" stop-color="#0F172A" stop-opacity=".05" /></linearGradient>
-            <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8" /></filter>
-          </defs>
-          <path d="M418 54 490 28M433 76l62-3M427 101l47 24M86 374l-54 26M105 350l-70 8" stroke="#FB7185" stroke-width="2" stroke-linecap="round" opacity=".7" />
-          <circle cx="438" cy="57" r="18" fill="#FB7185" opacity=".13" filter="url(#softGlow)" />
-          <g opacity=".8">
-            <rect x="350" y="136" width="132" height="82" rx="12" fill="#0F172A" fill-opacity=".72" stroke="#38BDF8" stroke-opacity=".42" />
-            <text x="366" y="158" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.5">QA FINDINGS</text>
-            <text x="366" y="190" fill="#E0F2FE" font-family="ui-monospace, monospace" font-size="25" font-weight="700">03</text>
-            <text x="402" y="190" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">issues found</text>
-            <path d="M366 202h87" stroke="#38BDF8" stroke-opacity=".35" />
-          </g>
-          <g opacity=".76">
-            <rect x="18" y="222" width="136" height="96" rx="12" fill="#0F172A" fill-opacity=".72" stroke="#FB7185" stroke-opacity=".4" />
-            <text x="34" y="245" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.5">FAILED CHECKS</text>
-            <circle cx="37" cy="267" r="4" fill="#FB7185" /><path d="M49 267h74" stroke="#FDA4AF" stroke-opacity=".55" />
-            <circle cx="37" cy="287" r="4" fill="#FB7185" /><path d="M49 287h57" stroke="#FDA4AF" stroke-opacity=".4" />
-            <circle cx="37" cy="307" r="4" fill="#38BDF8" /><path d="M49 307h83" stroke="#7DD3FC" stroke-opacity=".45" />
-          </g>
-          <path d="M350 176 314 186M154 260l-20 6" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 6" opacity=".6" />
-          <g transform="rotate(-7 255 215)">
-            <rect x="54" y="48" width="374" height="286" rx="22" fill="url(#brokenPanel)" stroke="currentColor" stroke-width="2" />
-            <path d="M54 103h374" stroke="currentColor" stroke-width="2" />
-            <circle cx="82" cy="76" r="6" fill="#FB7185" /><circle cx="103" cy="76" r="6" fill="currentColor" opacity=".5" /><circle cx="124" cy="76" r="6" fill="currentColor" opacity=".25" />
-            <rect x="88" y="137" width="126" height="12" rx="6" fill="currentColor" opacity=".3" /><rect x="88" y="163" width="182" height="9" rx="4.5" fill="currentColor" opacity=".16" /><rect x="88" y="184" width="146" height="9" rx="4.5" fill="currentColor" opacity=".16" />
-            <rect x="88" y="227" width="112" height="31" rx="8" fill="#FB7185" opacity=".18" stroke="#FB7185" stroke-width="1.5" /><path d="M112 243h62" stroke="#FB7185" stroke-width="2" stroke-linecap="round" />
-            <path d="M287 139 267 195l31 12-24 73 70-96-34-11 27-54-50 20Z" fill="#FB7185" opacity=".16" /><path d="m287 139-20 56 31 12-24 73 70-96-34-11 27-54-50 20Z" stroke="#FB7185" stroke-width="2.5" stroke-linejoin="round" />
-            <path d="M247 111 228 150l24 11-15 41M250 202l-17 38 26 14" stroke="#FB7185" stroke-width="3" stroke-linecap="round" opacity=".85" />
-            <text x="293" y="306" fill="#FB7185" font-family="ui-monospace, monospace" font-size="16" font-weight="700" letter-spacing="3">BUG_500</text>
-          </g>
-          <path d="m393 329 27 12-17 24-30-10 20-26ZM76 100l-23-16 18-21 26 12-21 25Z" fill="currentColor" opacity=".7" />
-          <path d="M409 344l19 9M399 357l16 7M88 83l-13-9M79 96l-16-7" stroke="#FB7185" stroke-width="2" stroke-linecap="round" />
-        </svg>
-      </div>
-      <div class="hero-eyebrow"><span class="status-dot"></span> CONSULTORIA DE QA · AUDITORIA DE RISCO E FLUXOS CRÍTICOS</div>
-      <h1 class="hero-headline">
-        Encontre a falha<br />
-        <span class="line-2">antes que ela custe uma venda.</span>
-      </h1>
-
-      <p class="hero-sub">
-        Audito checkouts, aplicativos Android, APIs e jornadas críticas antes que o cliente encontre o problema.
-        Em até 5 dias úteis, você recebe riscos priorizados, evidências reproduzíveis e um caminho claro para corrigir.
-      </p>
-
-      <div class="hero-ctas">
-        <a href="#contato" class="btn btn-primary" data-track="hero_cta_click" data-track-location="hero-primary">Conversar sobre meu produto</a>
-        <a href="#entregavel" class="btn btn-outline" data-track="diagnostic_view" data-track-location="hero-secondary">Conhecer o diagnóstico</a>
-      </div>
-
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-num">5+</span>
-          <span class="stat-label">anos em QA</span>
-        </div>
-        <div class="stat-sep"></div>
-        <div class="stat">
-          <span class="stat-num">35→76%</span>
-          <span class="stat-label">Quality Score em 1 trimestre</span>
-          <svg class="stat-chart" viewBox="0 0 100 36" preserveAspectRatio="none" aria-hidden="true">
-            <rect x="6" y="22" width="22" height="14" rx="2" class="stat-chart-bar stat-chart-bar--before" />
-            <rect x="72" y="2" width="22" height="34" rx="2" class="stat-chart-bar stat-chart-bar--after" />
-          </svg>
-        </div>
-        <div class="stat-sep"></div>
-        <div class="stat">
-          <span class="stat-num">Senior</span>
-          <span class="stat-label">experiência em QA</span>
+    <section class="field" aria-labelledby="t-entrega">
+      <div class="wrap give">
+        <h2 id="t-entrega">Você termina sabendo o que corrigir primeiro</h2>
+        <div class="prose">
+          <p>Eu entro sem conhecer os atalhos do time e sigo o fluxo que combinamos, inclusive pelos caminhos que um cliente apressado ou desconfiado tomaria.</p>
+          <p>Cada problema chega <strong>com prova</strong>: o passo a passo para repetir, o que deveria acontecer e o que aconteceu, com captura de tela quando ela ajuda. Quem vai corrigir não precisa adivinhar.</p>
+          <p>Os achados vêm <strong>em ordem de correção</strong>. No topo fica o que ameaça dinheiro, dados ou a confiança do cliente. O que pode esperar aparece como algo que pode esperar.</p>
+          <p>Na auditoria completa, quando a correção fica pronta, eu <strong>testo de novo os pontos críticos</strong>.</p>
         </div>
       </div>
+    </section>
 
-      <div class="hero-command" aria-label="Resumo de uma revisão de QA">
-        <div class="hero-command-head"><span><i></i> QA REVIEW / LIVE</span><span>AC_001</span></div>
-        <div class="hero-command-body">
-          <div class="hero-signal"><span class="hero-signal-ring"></span><strong>Qualidade<br />em movimento</strong></div>
-          <div class="hero-command-lines">
-            <div><span>fluxos críticos</span><b>03</b></div>
-            <div><span>evidências reproduzíveis</span><b>100%</b></div>
-            <div><span>risco antes do usuário</span><b class="hero-command-accent">detectado</b></div>
-          </div>
-        </div>
-        <div class="hero-command-foot"><span>AUDITORIA + EXPLORAÇÃO + API</span><span class="hero-live-dot"></span></div>
+    <section class="wrap sample" id="exemplo" aria-labelledby="t-exemplo">
+      <div class="sample-head">
+        <h2 id="t-exemplo">Veja como um achado chega até você</h2>
+        <p class="tag">Exemplo anonimizado com dados fictícios. Produto, valores e resultados foram criados para mostrar o formato.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="incident-optional" id="experiencia-qa" aria-labelledby="incidentOptionalTitle">
-    <div class="container incident-optional-inner">
-      <div><span class="section-tag">Demonstração opcional</span><h2 id="incidentOptionalTitle">Experimente o que seu cliente sente quando um fluxo falha.</h2><p>Uma simulação curta para mostrar por que mensagens de erro claras também fazem parte da qualidade.</p></div>
-      <button class="btn btn-outline" id="incidentTrigger" type="button" data-track="error_demo_start" data-track-location="optional-demo">Experimentar a simulação</button>
-    </div>
-  </section>
-
-  <!-- AUTORIDADE -->
-  <section class="authority-strip" aria-label="Experiência e autoridade">
-    <div class="container authority-grid">
-      <div class="authority-item"><span class="authority-index">01</span><div><strong>Missão crítica</strong><p>Pagamentos SmartPOS em 7 a 8 modelos Android no Brasil, Chile e Argentina.</p></div></div>
-      <div class="authority-item"><span class="authority-index">02</span><div><strong>Alto volume</strong><p>E-commerce e fluxos complexos de compra na KaBuM!.</p></div></div>
-      <div class="authority-item"><span class="authority-index">03</span><div><strong>Visão de processo</strong><p>Mais de 7 anos em operações na Embraer, CPFL Energia e Cutrale.</p></div></div>
-      <div class="authority-item authority-item--metric"><span class="authority-index">04</span><div><strong>Impacto mensurável</strong><p><b>35% → 76%</b> no Quality Score em um trimestre.</p></div></div>
-    </div>
-  </section>
-
-  <!-- SOBRE -->
-  <section class="section sobre" id="sobre">
-    <div class="container">
-      <div class="sobre-wrap">
-        <div class="sobre-left">
-          <div class="sobre-avatar">
-            <img src="foto.jpg" alt="Foto de André Cosolin" onerror="this.remove()" />
-            <span class="sobre-avatar-fallback">AC</span>
-          </div>
-          <span class="section-tag">Sobre</span>
-          <h2 class="section-title">QA que entende o produto,<br />não só o bug.</h2>
+      <article class="report" aria-label="Exemplo anonimizado de diagnóstico">
+        <header>
+          <p>Sistema de agendamento com plano mensal</p>
+          <p>Fluxo testado: contratar o plano e entrar</p>
+        </header>
+        <div class="finding">
+          <p class="sev">Corrigir antes de cobrar</p>
+          <h3>Pagamento confirmado, mas a conta continua bloqueada</h3>
+          <dl>
+            <div><dt>Como repetir</dt><dd>Criar uma conta, escolher o plano mensal, pagar no ambiente de teste e fechar a aba antes de voltar ao sistema. Entrar de novo.</dd></div>
+            <div><dt>Deveria acontecer</dt><dd>O plano aparece ativo no próximo acesso.</dd></div>
+            <div><dt>Aconteceu</dt><dd>O sistema pede o pagamento outra vez. Repetiu em 4 de 4 tentativas.</dd></div>
+            <div><dt>O que está em jogo</dt><dd>Cliente cobrado sem receber, com chance de pagar em dobro ou pedir estorno.</dd></div>
+            <div><dt>Reteste</dt><dd>Corrigido. O acesso liberou mesmo com a aba fechada.</dd></div>
+          </dl>
         </div>
-        <div class="sobre-right">
-          <div class="about-carousel" id="aboutCarousel" tabindex="0" aria-label="Sobre André Cosolin">
-            <div class="about-carousel-top">
-              <span class="about-carousel-counter" data-about-counter>01 / 06</span>
-              <div class="about-carousel-progress" aria-hidden="true"><span data-about-progress></span></div>
-              <span class="about-carousel-topic" data-about-topic>QUEM SOU</span>
-            </div>
-            <div class="about-slides" aria-live="polite">
-              <article class="about-slide is-active" data-about-slide data-topic="QUEM SOU">
-                <p>Olá, sou o <span class="highlight">André Cosolin</span>, QA Engineer Sênior em <span class="highlight">Araraquara/SP</span>.</p>
-                <p>Trabalho principalmente com testes manuais e exploratórios em pagamentos digitais, e-commerce, aplicativos Android e APIs. Atendo equipes remotamente no Brasil e no exterior, com escopo e entregas combinados desde o início.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="EXPERIÊNCIA">
-                <p>Comecei na <span class="highlight">Newcon Software</span> com testes funcionais manuais e organização de ciclos de teste no Jira.</p>
-                <p>Depois, passei mais de dois anos na <span class="highlight">KaBuM!</span>, testando fluxos de e-commerce de alto volume, incluindo o configurador Monte seu PC. Também fiz uma prova de conceito de automação com Playwright, trabalhei com Locust e consultei dados com SQL.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="IMPACTO">
-                <p>Na <span class="highlight">Sensedia</span>, atuei em um projeto SmartPOS da <span class="highlight">Getnet</span>. Hoje sou QA Sênior na Getnet, trabalhando com aplicativos de pagamento em 7 a 8 modelos de terminais Android usados no Brasil, Chile e Argentina.</p>
-                <p>Também valido APIs REST com Postman e SQL, preparo cenários e relatos claros e ajudei a elevar o Quality Score do domínio de <span class="highlight">35% para 76% em um trimestre</span>.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="COMO TRABALHO">
-                <p>Meu foco é entender como o produto deve funcionar, explorar os fluxos e registrar o que precisa de atenção de um jeito útil para a equipe.</p>
-                <p>Também uso IA como apoio para criar testes automatizados. A escolha dos cenários, a revisão do código e a validação dos resultados continuam comigo.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="DIFERENCIAL">
-                <p>Antes de migrar para a TI, passei mais de 7 anos coordenando operações logísticas e industriais em multinacionais como <span class="highlight">Embraer, CPFL Energia e Cutrale</span>.</p>
-                <p>Essa experiência com KAIZEN, PDCA e 5S me ajuda a enxergar fluxos ponta a ponta, gargalos operacionais e o impacto real de uma falha no bolso do cliente.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="FORMAÇÃO">
-                <p>Sou pós-graduando em <span class="highlight">Engenharia de Qualidade e Testes de Software pela PUC Minas</span>, possuo <span class="highlight">MBA em Gestão de Projetos</span> e sou tecnólogo em Segurança da Informação pela <span class="highlight">Fatec</span>.</p>
-                <p>Meu entregável é um diagnóstico claro de risco e qualidade. Testes manuais, automação e organização de QA entram como meios conforme a necessidade do projeto.</p>
-              </article>
-            </div>
-            <div class="about-carousel-controls">
-              <button type="button" class="about-carousel-arrow" data-about-prev aria-label="Slide anterior">←</button>
-              <div class="about-carousel-dots" role="tablist" aria-label="Navegação do sobre">
-                <button type="button" class="about-carousel-dot is-active" data-about-to="0" aria-label="Ir para slide 1" aria-pressed="true"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="1" aria-label="Ir para slide 2" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="2" aria-label="Ir para slide 3" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="3" aria-label="Ir para slide 4" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="4" aria-label="Ir para slide 5" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="5" aria-label="Ir para slide 6" aria-pressed="false"></button>
-              </div>
-              <button type="button" class="about-carousel-arrow" data-about-next aria-label="Próximo slide">→</button>
-            </div>
-          </div>
+        <ol class="queue" start="2">
+          <li><h3>O cupom some entre o resumo e a cobrança</h3><p>Corrigir antes de cobrar</p></li>
+          <li><h3>Cartão recusado mostra só “erro inesperado”</h3><p>Corrigir em seguida</p></li>
+          <li><h3>O nome do plano aparece cortado em telas pequenas</h3><p>Pode esperar</p></li>
+        </ol>
+      </article>
+    </section>
 
-          <div class="sobre-escopo">
-             <p class="escopo-title">Como posso ajudar a sua empresa</p>
-            <ul class="escopo-list">
-              <li>
-                 <span class="escopo-item-title">Diagnóstico de risco em até 3 fluxos</span>
-                 Uma entrega curta para auditar cadastro, login, checkout, primeiro uso ou outro fluxo crítico antes
-                 de um lançamento, venda ou apresentação.
-              </li>
-              <li>
-                 <span class="escopo-item-title">Auditoria para Web, Android e APIs</span>
-                Diagnóstico dos fluxos importantes em sites, aplicativos Android, integrações e endpoints,
-                conforme escopo acordado.
-              </li>
-              <li>
-                <span class="escopo-item-title">Aceleração de QA com apoio de IA</span>
-                Quando adequado, uso IA para apoiar dados e testes automatizados e reviso os cenários,
-                scripts e resultados antes de considerar a automação pronta.
-              </li>
-            </ul>
-          </div>
+    <section class="wrap fit" aria-labelledby="t-fit">
+      <h2 id="t-fit">Nem todo produto precisa disso agora</h2>
+      <div class="fit-grid">
+        <div>
+          <h3>Faz sentido se</h3>
+          <p>Você construiu com ajuda de IA, o produto parece pronto e a próxima etapa é cobrar ou mostrar para um cliente.</p>
+          <p>Seu estúdio ou software house vai entregar um projeto e quer que alguém de fora passe por ele antes do cliente.</p>
+          <p>Existe um fluxo que não pode falhar na frente de quem paga, como contratação, pagamento ou primeiro acesso.</p>
+        </div>
+        <div class="no">
+          <h3>Não faz sentido se</h3>
+          <p>Ainda não há nada para usar, só ideia ou protótipo de tela.</p>
+          <p>Você procura quem programe as correções. Eu encontro, comprovo e priorizo; quem corrige é o seu time.</p>
+          <p>O que você precisa é de um teste de invasão, um laudo de segurança ou uma certificação.</p>
+          <p>Não vai haver tempo para corrigir nada antes da data.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SERVIÇOS -->
-  <section class="section servicos" id="servicos">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Soluções</span>
-        <h2 class="section-title">Produtos de qualidade para reduzir risco</h2>
+    <section class="proof" aria-labelledby="t-prova">
+      <div class="wrap proof-grid">
+        <div>
+          <h2 id="t-prova">Meu trabalho é testar o que envolve dinheiro dos outros</h2>
+          <p>São mais de 5 anos em QA. Testei pagamentos em maquininhas Android usadas no Brasil, no Chile e na Argentina, e fluxos de compra em e‑commerce de alto volume.</p>
+          <p>Não sou desenvolvedor e não vendo desenvolvimento. Sou especialista em qualidade e testes. Uso IA como ferramenta para ganhar tempo, e a decisão sobre o que é problema continua sendo minha.</p>
+          <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">Confira meu histórico no LinkedIn</a></p>
+        </div>
+        <figure class="score">
+          <figcaption>Quality Score da área em que atuei, em um trimestre</figcaption>
+          <div class="bar" style="--v:35%"><span>Antes</span><i></i><b>35%</b></div>
+          <div class="bar now" style="--v:76%"><span>Depois</span><i></i><b>76%</b></div>
+          <p>Resultado de equipe, do qual participei organizando testes, ciclos e métricas. Vem da minha experiência profissional, não de um cliente da QA Bits.</p>
+        </figure>
       </div>
-      <div class="cards-grid">
+    </section>
 
-        <div class="card card-featured">
-          <p class="card-num">01</p>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
-          </div>
-          <span class="card-kicker">Oferta principal · 5 dias úteis</span>
-          <h3>Diagnóstico de risco e conversão</h3>
-          <p>Auditoria de até 3 fluxos críticos, como cadastro, login e checkout. Você recebe um mapa de riscos priorizado por impacto, evidências reproduzíveis e clareza sobre o que corrigir primeiro.</p>
-          <a href="#entregavel" class="card-action" data-track="service_click" data-track-location="service-01">Ver exemplo de entrega →</a>
-        </div>
-
-        <div class="card">
-          <p class="card-num">02</p>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01M9 6h6M9 10h6M9 14h4"/></svg>
-          </div>
-          <h3>Auditoria exploratória e resiliência</h3>
-          <p>Simulo cenários reais, bordas e falhas silenciosas que escapam de verificações superficiais e podem interromper jornadas importantes.</p>
-        </div>
-
-        <div class="card">
-          <p class="card-num">03</p>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l3 3-3 3M13 15h3"/><circle cx="12" cy="12" r="10"/></svg>
-          </div>
-          <h3>Validação de APIs e integrações</h3>
-          <p>Verifico contratos, payloads, status codes e regras de negócio em endpoints REST, com registros claros para investigação e correção.</p>
-        </div>
-
-        <div class="card">
-          <p class="card-num">04</p>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg>
-          </div>
-          <h3>Aceleração de QA com IA</h3>
-          <p>Uso IA para apoiar a criação de massa de dados e scripts de automação, sempre com supervisão sênior nas regras críticas e validação dos resultados.</p>
-        </div>
-
-        <div class="card">
-          <p class="card-num">05</p>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-          </div>
-          <h3>Governança e estruturação de QA</h3>
-          <p>Organizo cenários, ciclos, métricas e registros no Jira, Zephyr Scale ou Azure DevOps para dar previsibilidade ao processo de qualidade.</p>
-        </div>
-
+    <section class="wrap price" id="precos" aria-labelledby="t-precos">
+      <h2 id="t-precos">Comece por um fluxo ou olhe até três</h2>
+      <p class="intro">Preço piloto, de lançamento da oferta. Os valores podem mudar depois desta fase.</p>
+      <div class="offers">
+        <article>
+          <h3>Um fluxo crítico</h3>
+          <p class="val">R$&nbsp;297</p>
+          <p>Para tirar a dúvida sobre o caminho que mais preocupa você.</p>
+          <ul>
+            <li>Um fluxo testado de ponta a ponta</li>
+            <li>Relatório curto com os achados</li>
+            <li>Prazo de 2 dias úteis depois do acesso</li>
+          </ul>
+          <p class="out">Não inclui conversa longa nem reteste completo.</p>
+        </article>
+        <article class="full">
+          <h3>Auditoria completa</h3>
+          <p class="val">R$&nbsp;690</p>
+          <p>Para quem vai cobrar, lançar ou entregar e precisa olhar o conjunto.</p>
+          <ul>
+            <li>Até três fluxos combinados</li>
+            <li>Relatório priorizado</li>
+            <li>Conversa de até 30 minutos sobre os achados</li>
+            <li>Reteste dos problemas críticos</li>
+            <li>Prazo de 3 dias úteis depois do acesso</li>
+          </ul>
+          <p class="deal"><strong>Se eu não encontrar pelo menos três problemas reproduzíveis e relevantes nos fluxos combinados, a segunda metade não é cobrada.</strong></p>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SITUAÇÕES -->
-  <section class="section situacoes" id="situacoes">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Quando faz sentido</span><h2 class="section-title">Problemas que merecem investigação</h2><p class="section-sub">Se uma destas situações parece familiar, uma auditoria curta pode ajudar a separar percepção de evidência.</p></div>
-      <div class="situacoes-grid">
-        <div class="situacao-card"><span>01</span><h3>O login falha para alguns usuários</h3><p>Relatos aparecem, mas ninguém consegue reproduzir com segurança.</p></div>
-        <div class="situacao-card"><span>02</span><h3>A compra para antes do pagamento</h3><p>O funil parece funcionar, mas há dúvidas sobre onde a jornada perde força.</p></div>
-        <div class="situacao-card"><span>03</span><h3>A versão nova quebra em Android</h3><p>O comportamento muda entre aparelhos, versões ou condições de uso.</p></div>
-        <div class="situacao-card"><span>04</span><h3>A integração gera retrabalho</h3><p>APIs retornam dados inconsistentes ou os erros chegam tarde demais.</p></div>
-        <div class="situacao-card"><span>05</span><h3>A equipe entrega sem capacidade de QA</h3><p>As funcionalidades avançam, mas os fluxos importantes ficam sem validação suficiente.</p></div>
-        <div class="situacao-card"><span>06</span><h3>O suporte está recebendo os mesmos relatos</h3><p>Os sinais existem, mas ainda falta uma investigação organizada.</p></div>
+    <section class="wrap faq" id="duvidas" aria-labelledby="t-faq">
+      <h2 id="t-faq">Antes de me dar acesso</h2>
+      <div>
+        <details>
+          <summary>Que acesso você precisa?</summary>
+          <p>O mesmo que um cliente teria: o endereço do produto e uma conta de teste. Se o fluxo envolve mais de um perfil, uma conta para cada. Não preciso do código e não peço a sua senha pessoal.</p>
+        </details>
+        <details>
+          <summary>Vai mexer com dados dos meus clientes?</summary>
+          <p>O teste usa dados fictícios, de preferência em um ambiente separado. Se algum dado real aparecer durante o trabalho, eu aviso você e não o reproduzo no relatório.</p>
+        </details>
+        <details>
+          <summary>Como você testa pagamento sem cobrar ninguém?</summary>
+          <p>No ambiente de teste do seu meio de pagamento, o sandbox, com cartões de teste. Se ele ainda não estiver configurado, combinamos antes até onde dá para ir. Não faço cobrança real sem a sua autorização.</p>
+        </details>
+        <details>
+          <summary>Quando o prazo começa a contar?</summary>
+          <p>Quando o acesso funciona e os fluxos estão combinados. A partir daí são 2 dias úteis para um fluxo e 3 para a auditoria completa.</p>
+        </details>
+        <details>
+          <summary>O relatório serve para quem não é técnico?</summary>
+          <p>Serve. Cada achado diz em português claro o que acontece e o que está em jogo. O passo a passo para repetir vem junto, para quem vai corrigir.</p>
+        </details>
+        <details>
+          <summary>Depois do teste, posso dizer que não há erros?</summary>
+          <p>Não. Eu testo os fluxos combinados, no ambiente e na versão daquele momento. O relatório mostra o que encontrei e o que ficou de fora. Ele diminui o risco de uma surpresa, mas não elimina todos os problemas nem substitui uma avaliação de segurança.</p>
+        </details>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- COMO FUNCIONA -->
-  <section class="section processo" id="processo">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Como funciona</span><h2 class="section-title">Do primeiro contexto ao diagnóstico</h2><p class="section-sub">Um processo curto, com escopo combinado e comunicação clara em cada etapa.</p></div>
-      <div class="processo-grid">
-        <div class="processo-step"><span>01</span><h3>Entendimento</h3><p>Conversamos sobre o produto, os usuários e os fluxos que merecem atenção.</p></div>
-        <div class="processo-step"><span>02</span><h3>Escopo</h3><p>Alinhamos ambientes, acessos, limites, prazo e o que será entregue.</p></div>
-        <div class="processo-step"><span>03</span><h3>Validação</h3><p>Investigo os comportamentos autorizados e registro evidências reproduzíveis.</p></div>
-        <div class="processo-step"><span>04</span><h3>Diagnóstico</h3><p>Você recebe riscos priorizados, recomendações, limitações e próximos passos.</p></div>
+    <section class="end" aria-labelledby="t-fim">
+      <div class="wrap">
+        <h2 id="t-fim">O que não pode falhar quando o cliente chegar?</h2>
+        <p>Me conte o que o produto faz e a data que está na sua cabeça. Se o teste não for útil agora, eu digo.</p>
+        <a class="btn" href="https://wa.me/5516997031879?text=Ol%C3%A1%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits%20e%20quero%20conversar%20sobre%20um%20produto%20que%20estou%20para%20cobrar%2C%20lan%C3%A7ar%20ou%20entregar." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+        <p class="mail">Prefere e-mail? <a href="mailto:andre.cosolin@gmail.com">andre.cosolin@gmail.com</a></p>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ENTREGÁVEL -->
-  <section class="section entregavel" id="entregavel">
-    <div class="container entregavel-layout">
-      <div class="section-header"><span class="section-tag">Veja o que você recebe</span><h2 class="section-title">Um diagnóstico que a equipe consegue usar</h2><p class="section-sub">O resultado não é uma lista solta de bugs. É um registro organizado para ajudar produto e desenvolvimento a decidir o que fazer primeiro.</p></div>
-      <div class="report-demo" data-track="diagnostic_view" data-track-location="sample-report">
-        <div class="report-demo-head"><span>QA.bits / DIAGNÓSTICO DEMONSTRATIVO</span><b>EXEMPLO</b></div>
-        <div class="report-demo-summary"><span class="report-risk-mark">!</span><div><strong>Risco alto no checkout</strong><p>O fluxo permite avançar após uma resposta de pagamento inconclusiva.</p></div><span class="report-priority">P1</span></div>
-        <div class="report-demo-grid"><div><small>Resultado esperado</small><p>O usuário recebe uma confirmação clara ou pode tentar novamente.</p></div><div><small>Resultado observado</small><p>A tela permanece em processamento sem explicar o próximo passo.</p></div></div>
-        <details><summary>Ver estrutura do diagnóstico</summary><ul><li>Resumo executivo e escopo avaliado</li><li>Ambiente, fluxo e passos para reprodução</li><li>Impacto, prioridade e evidências</li><li>Recomendação, limitação e próximo passo</li></ul></details>
-        <p class="report-disclaimer">Exemplo fictício para demonstrar o formato. Não representa dados de cliente.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- STACK -->
-  <section class="section stack" id="stack">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Método</span>
-        <h2 class="section-title">Ferramentas a serviço da decisão</h2>
-        <p class="section-sub">A análise define o que precisa ser validado. Exploração, API, automação e IA entram como meios para transformar risco em decisão clara.</p>
-      </div>
-      <div class="stack-tags">
-        <span class="tag">Postman</span>
-        <span class="tag">Jira</span>
-        <span class="tag">Zephyr Scale</span>
-        <span class="tag">Azure DevOps</span>
-        <span class="tag">REST API</span>
-        <span class="tag">BDD / Gherkin</span>
-        <span class="tag">SQL / NoSQL</span>
-        <span class="tag">Figma</span>
-        <span class="tag">Appium</span>
-        <span class="tag">Espresso</span>
-        <span class="tag">GitHub Actions</span>
-        <span class="tag">Kotlin</span>
-        <span class="tag">Python</span>
-        <span class="tag">ADB</span>
-        <span class="tag">Android Studio</span>
-        <span class="tag">Playwright</span>
-        <span class="tag">Locust</span>
-        <span class="tag">SonarQube</span>
-        <span class="tag">Maestro</span>
-        <span class="tag">Windsurf</span>
-        <span class="tag">X-ray</span>
-        <span class="tag">Git</span>
-        <span class="tag">GitHub Copilot</span>
-        <span class="tag">Claude AI</span>
-        <span class="tag">MCP</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- DIFERENCIAIS -->
-  <section class="section diferenciais" id="diferenciais">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Diferenciais</span>
-        <h2 class="section-title">Por que trabalhar comigo</h2>
-      </div>
-      <div class="diff-grid">
-
-        <div class="diff-card">
-          <div class="diff-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
-          </div>
-          <div>
-            <h4>Android e terminais SmartPOS</h4>
-            <p>Experiência testando aplicativos Android executados em terminais de pagamento SmartPOS, considerando dispositivo, sistema operacional, integrações e uso real.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3M7 8h10M7 12h6"/></svg>
-          </div>
-          <div>
-            <h4>Aplicações web e sistemas corporativos</h4>
-            <p>Também valido sites, aplicações web, ERPs e sistemas internos, trabalhando com o acesso, o ambiente e o escopo autorizados pelo cliente.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <div>
-            <h4>IA como apoio à automação</h4>
-            <p>Uso ferramentas de IA para acelerar a criação de testes automatizados, mantendo análise humana dos cenários e validação dos resultados.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          </div>
-          <div>
-            <h4>Visão sistêmica de operações</h4>
-            <p>7+ anos em indústrias como Embraer e CPFL com KAIZEN, PDCA e 5S. Enxergo qualidade além do teste pontual.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-          </div>
-          <div>
-            <h4>Comunicação direta</h4>
-            <p>Relatórios que os devs entendem, alinhamento humanizado e sem ruído de gestão.</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJETOS -->
-  <section class="section projetos" id="projetos">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Projetos</span>
-        <h2 class="section-title">Experiência aplicada e laboratório</h2>
-        <p class="section-sub">Conheça os contextos em que atuei e veja, logo abaixo, projetos técnicos públicos que mostram como penso em fluxos, riscos e evidências.</p>
-      </div>
-      <p class="project-group-label">Estudos de caso e experiência aplicada</p>
-      <div class="projetos-grid">
-
-        <div class="projeto-card projeto-card--case">
-          <div class="projeto-header"><div class="projeto-icon">SP</div><div class="projeto-badges"><span class="badge">Caso anonimizado</span><span class="badge">Android</span><span class="badge">APIs</span></div></div>
-          <h3>Ecossistema SmartPOS multi-país</h3>
-          <p>Experiência em um ambiente de pagamentos com 7 a 8 modelos de terminais Android usados no Brasil, Chile e Argentina, validando jornadas, APIs e regras de negócio.</p>
-          <div class="case-result"><strong>35% → 76%</strong><span>Quality Score em um trimestre</span></div>
-        </div>
-
-        <div class="projeto-card projeto-card--case">
-          <div class="projeto-header"><div class="projeto-icon">EC</div><div class="projeto-badges"><span class="badge">Experiência profissional</span><span class="badge">E-commerce</span></div></div>
-          <h3>E-commerce de alto volume</h3>
-          <p>Validação de fluxos complexos de compra e do configurador Monte seu PC em um cenário de alto tráfego, combinando exploração, dados e visão de conversão.</p>
-          <div class="case-result"><strong>Fluxos críticos</strong><span>Compra, configuração e checkout</span></div>
-        </div>
-
-      </div>
-      <p class="project-group-label project-group-label--lab">Laboratório técnico e produtos próprios</p>
-      <div class="projetos-grid">
-
-        <div class="projeto-card">
-          <div class="projeto-header">
-            <div class="projeto-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4m0 0h18"/></svg>
-            </div>
-            <div class="projeto-badges">
-              <span class="badge">Playwright</span>
-              <span class="badge">TypeScript</span>
-              <span class="badge">E2E</span>
-            </div>
-          </div>
-          <h3>8flow CRM: E2E Tests</h3>
-          <p>Suite de testes end-to-end para um CRM completo. Arquitetura Page Object Model, cobertura de fluxos críticos e configuração de ambiente via variáveis de ambiente.</p>
-          <a href="https://github.com/andrecosolin/8flow-e2e-tests" target="_blank" rel="noopener noreferrer" class="projeto-link">
-            Ver repositório
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-          </a>
-        </div>
-
-        <div class="projeto-card">
-          <div class="projeto-header">
-            <div class="projeto-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <div class="projeto-badges">
-              <span class="badge">Playwright</span>
-              <span class="badge">TypeScript</span>
-              <span class="badge">Projeto de estudo</span>
-            </div>
-          </div>
-          <h3>Playwright: testes de tarefas</h3>
-          <p>Projeto de estudo com testes para criação, validação, conclusão e exclusão de tarefas. Inclui helpers de API e organização dos testes com Playwright e TypeScript.</p>
-          <a href="https://github.com/andrecosolin/QAExperiencePlayWright" target="_blank" rel="noopener noreferrer" class="projeto-link">
-            Ver repositório
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-          </a>
-        </div>
-
-        <div class="projeto-card">
-          <div class="projeto-header">
-            <div class="projeto-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-            </div>
-            <div class="projeto-badges">
-              <span class="badge">RobotFramework</span>
-              <span class="badge">KaBuM!</span>
-            </div>
-          </div>
-          <h3>QAWeek KaBuM!: Apresentação</h3>
-          <p>Projeto de automação desenvolvido e apresentado internamente no evento QAWeek do KaBuM!. Cobre cenários de login válido e inválido com RobotFramework.</p>
-          <a href="https://github.com/andrecosolin/ProjetoQAWeek" target="_blank" rel="noopener noreferrer" class="projeto-link">
-            Ver repositório
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-          </a>
-        </div>
-
-        <div class="projeto-card projeto-card--destaque">
-          <div class="projeto-header">
-            <div class="projeto-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2M12 12v5M9.5 14.5h5"/></svg>
-            </div>
-            <div class="projeto-badges">
-              <span class="badge">Next.js</span>
-              <span class="badge">TypeScript</span>
-              <span class="badge">Supabase</span>
-              <span class="badge badge--green">Live</span>
-            </div>
-          </div>
-          <h3>ElloJob: portal de oportunidades</h3>
-          <p>Produto próprio desenvolvido com apoio de IA, usando Next.js, TypeScript e Supabase. No repositório está o mapeamento completo dos fluxos (publicação, busca, edição e remoção), com estados de erro, riscos conhecidos e prioridades para automação.</p>
-          <div class="projeto-links">
-            <a href="https://ellojob.vercel.app" target="_blank" rel="noopener noreferrer" class="projeto-link">
-              Ver aplicação
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-            </a>
-            <a href="https://github.com/andrecosolin/ellojob" target="_blank" rel="noopener noreferrer" class="projeto-link projeto-link--secondary">
-              Ver código
-              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <div class="projeto-card">
-          <div class="projeto-header">
-            <div class="projeto-icon">ER</div>
-            <div class="projeto-badges">
-              <span class="badge">JavaScript</span>
-              <span class="badge">Automação</span>
-            </div>
-          </div>
-          <h3>Edital Radar</h3>
-          <p>Projeto público que coleta editais e chamadas de fomento e gera uma newsletter semanal automatizada com GitHub Actions.</p>
-          <a href="https://github.com/andrecosolin/edital-radar" target="_blank" rel="noopener noreferrer" class="projeto-link">Ver repositório</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTATO -->
-  <section class="section faq" id="faq">
-    <div class="container faq-layout">
-      <div class="section-header"><span class="section-tag">Perguntas frequentes</span><h2 class="section-title">O que costuma ficar em aberto</h2></div>
-      <div class="faq-list">
-        <details><summary>Preciso ter uma equipe de QA para contratar?</summary><p>Não. O diagnóstico pode apoiar uma equipe de produto ou desenvolvimento que precisa de uma investigação pontual e organizada.</p></details>
-        <details><summary>Preciso disponibilizar o código-fonte?</summary><p>Não necessariamente. O escopo pode começar pelos fluxos acessíveis no ambiente combinado. Código, logs ou documentação só entram quando forem úteis e autorizados.</p></details>
-        <details><summary>O serviço inclui a correção dos problemas?</summary><p>O foco é identificar, evidenciar, priorizar e recomendar. A implementação da correção continua com a equipe responsável pelo produto.</p></details>
-        <details><summary>Como o orçamento é definido?</summary><p>Considero os fluxos, ambientes, acessos, prazo e profundidade da investigação. O valor é combinado depois do entendimento inicial.</p></details>
-        <details><summary>É possível contratar acompanhamento contínuo?</summary><p>Sim, podemos avaliar novas versões, validações de correção ou uma rotina de QA conforme a necessidade. Isso é discutido depois do primeiro escopo.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contato" id="contato">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Contato</span>
-        <h2 class="section-title">Vamos conversar sobre<br /><span class="gradient-text">o risco do seu produto?</span></h2>
-        <p class="section-sub">Conte qual produto, jornada ou fluxo crítico você quer proteger. Eu ajudo a transformar incerteza em um diagnóstico claro e acionável.</p>
-      </div>
-
-      <div class="contato-links-center">
-
-
-          <a href="https://wa.me/5516991077496?text=Ol%C3%A1%2C%20conheci%20a%20QA.bits%20pelo%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20a%20valida%C3%A7%C3%A3o%20de%20um%20produto%20digital." target="_blank" rel="noopener noreferrer" class="contact-link whatsapp" data-track="whatsapp_click" data-track-location="contact">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            WhatsApp
-          </a>
-
-          <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer" class="contact-link instagram" data-track="instagram_click" data-track-location="contact">Instagram QA.bits</a>
-
-          <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer" class="contact-link linkedin" data-track="linkedin_click" data-track-location="contact">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            LinkedIn
-          </a>
-
-          <a href="https://github.com/andrecosolin" target="_blank" rel="noopener noreferrer" class="contact-link github">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-
-          <a href="mailto:andre.cosolin@gmail.com" class="contact-link email" data-track="email_click" data-track-location="contact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            E-mail
-          </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <a href="#hero" class="nav-logo"><span class="brand-logo-mark" aria-hidden="true"></span><span class="nav-brand-main">QA.bits</span><span class="nav-brand-by">por André Cosolin</span></a>
-      <p class="footer-location">Araraquara, SP · São Carlos · Ribeirão Preto · Remoto Brasil e exterior</p>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/andrecosolin" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="mailto:andre.cosolin@gmail.com">E-mail</a>
-      </div>
-      <p class="footer-copy">© 2026 André Cosolin · Consultoria de QA e auditoria de fluxos críticos</p>
-    </div>
+  <footer class="wrap foot">
+    <p>QA Bits é o serviço independente de André Cosolin. Araraquara, SP, com atendimento remoto.</p>
+    <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

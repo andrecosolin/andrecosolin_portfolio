@@ -1,0 +1,39 @@
+# QA Bits
+
+> Serviço independente de André Cosolin, QA sênior. Ele usa um produto digital como um cliente usaria e mostra, com prova, o que pode custar venda, cliente, dinheiro ou reputação antes de cobrar, lançar ou entregar.
+
+André é especialista em qualidade e testes. Não atua como desenvolvedor e não executa as correções. Usa IA como ferramenta de apoio.
+
+## Para quem
+
+- Founders que construíram um produto com IA e estão para cobrar, lançar ou mostrar para um cliente.
+- Software houses e estúdios que querem um olhar independente antes da entrega.
+
+## Ofertas piloto
+
+Preços de lançamento da oferta, definidos em 30/12/2026. Podem mudar.
+
+- Um fluxo crítico, R$ 297: relatório curto, em 2 dias úteis depois do acesso. Não inclui conversa longa nem reteste completo.
+- Auditoria completa de até três fluxos, R$ 690: relatório priorizado, conversa de até 30 minutos e reteste dos problemas críticos, em 3 dias úteis depois do acesso. Se não houver pelo menos três problemas reproduzíveis e relevantes nos fluxos combinados, a segunda metade não é cobrada.
+
+## Experiência
+
+- Mais de 5 anos em QA.
+- Pagamentos em maquininhas Android usadas no Brasil, no Chile e na Argentina.
+- E-commerce de alto volume.
+- Participação na evolução do Quality Score de uma área de 35% para 76% em um trimestre, em experiência profissional. Não é caso de cliente da QA Bits.
+
+## Limites
+
+- O teste cobre os fluxos, o ambiente e a versão combinados. Não garante ausência de erros.
+- Não é teste de invasão, laudo de segurança nem certificação.
+- Usa dados fictícios. Pagamentos são testados em sandbox.
+- O diagnóstico mostrado no site é um exemplo anonimizado com dados fictícios.
+
+## Contato
+
+- Site: https://qabits.netlify.app/
+- WhatsApp: https://wa.me/5516997031879
+- E-mail: andre.cosolin@gmail.com
+- LinkedIn: https://www.linkedin.com/in/andrecosolin/
+- Instagram: https://www.instagram.com/qa.bits/
