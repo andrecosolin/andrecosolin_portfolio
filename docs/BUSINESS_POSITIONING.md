@@ -6,7 +6,7 @@ QA.bits é uma consultoria de qualidade de software por André Cosolin. O foco �
 
 ## Oferta de entrada
 
-Um fluxo crítico por R$ 297 ou auditoria completa de até três fluxos por R$ 690, em preço piloto. Detalhes em `SERVICES.md`.
+Um fluxo crítico por R$ 297, em preço piloto. A auditoria de até três fluxos, por R$ 690, é oferecida só na conversa. Detalhes em `SERVICES.md`.
 
 O diagnóstico não é certificação completa nem garantia de ausência de falhas. Ele é uma investigação delimitada, com riscos priorizados, evidências e recomendações.
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>QA Bits | Teste seu produto antes de cobrar por ele</title>
-  <meta name="description" content="André Cosolin, QA sênior, usa seu produto como um cliente usaria e mostra o que pode custar uma venda. Relatório com prova, a partir de R$ 297." />
+  <meta name="description" content="André Cosolin, QA sênior, usa seu produto como um cliente usaria e mostra o que pode custar uma venda. Um fluxo por R$ 297, em 2 dias úteis." />
   <link rel="canonical" href="https://qabits.netlify.app/" />
   <meta name="google-site-verification" content="0a6u-U_HS1AW7EAEq7D7ukA5fP4KlkNfljepVfi30XE" />
   <meta name="theme-color" content="#ffffff" />
@@ -45,11 +45,10 @@
         "name": "QA Bits",
         "url": "https://qabits.netlify.app/",
         "serviceType": "Teste independente de produtos digitais",
-        "description": "Teste de fluxos críticos feito por um QA sênior antes de cobrar, lançar ou entregar, com relatório priorizado e evidência reproduzível.",
+        "description": "Teste de fluxos críticos feito por um QA sênior antes de cobrar, lançar ou entregar, com relatório curto e evidência reproduzível.",
         "provider": { "@id": "https://qabits.netlify.app/#andre" },
         "offers": [
-          { "@type": "Offer", "name": "Um fluxo crítico (preço piloto)", "price": "297.00", "priceCurrency": "BRL" },
-          { "@type": "Offer", "name": "Auditoria completa de até três fluxos (preço piloto)", "price": "690.00", "priceCurrency": "BRL" }
+          { "@type": "Offer", "name": "Um fluxo crítico (preço piloto)", "price": "297.00", "priceCurrency": "BRL" }
         ]
       }
     ]
@@ -66,8 +65,7 @@
     </a>
     <nav aria-label="Principal">
       <a href="#exemplo">Exemplo</a>
-      <a href="#precos">Preços</a>
-      <a href="#duvidas">Dúvidas</a>
+      <a href="#preco">Preço</a>
     </nav>
   </header>
 
@@ -94,185 +92,86 @@
     </section>
 
     <section class="wrap scenes" aria-labelledby="t-cenas">
-      <h2 id="t-cenas">Para quem construiu, está tudo funcionando</h2>
-      <p class="intro">Você conhece o caminho certo e passa por ele sem pensar. O cliente chega por outro lado, com outro celular e sem ninguém para explicar.</p>
+      <h2 id="t-cenas">Para você funciona. E para o cliente?</h2>
       <ul>
         <li>
-          <h3>O link abre para você. Para o cliente, não.</h3>
-          <p>Você estava logado quando testou. Ele toca na proposta, encontra uma tela de erro e talvez nem avise.</p>
-        </li>
-        <li>
-          <h3>O valor aceito não é o valor registrado.</h3>
-          <p>O desconto aparece uma vez, some ou entra em dobro. A diferença vira discussão com o cliente ou sai do seu bolso.</p>
+          <h3>O link abre para você. Para ele, não.</h3>
+          <p>Você estava logado quando testou. Ele encontra uma tela de erro e talvez nem avise.</p>
         </li>
         <li>
           <h3>A cobrança saiu sem ninguém confirmar.</h3>
-          <p>Faltou uma etapa entre o toque no botão e o cartão. O contato seguinte é um pedido de estorno.</p>
+          <p>O contato seguinte é um pedido de estorno.</p>
         </li>
         <li>
           <h3>Um usuário abriu os dados de outro.</h3>
-          <p>Bastou mudar um número no endereço da página. Depois disso, explicar que foi um detalhe técnico não resolve.</p>
-        </li>
-        <li>
-          <h3>O pagamento entrou. O acesso não liberou.</h3>
-          <p>Seu painel mostra uma venda. Do outro lado, alguém pagou e continua trancado para fora.</p>
+          <p>Bastou mudar um número no endereço da página.</p>
         </li>
       </ul>
       <p class="note">Situações ilustrativas. Nenhuma delas descreve um cliente da QA Bits.</p>
     </section>
 
-    <section class="field" aria-labelledby="t-entrega">
-      <div class="wrap give">
-        <h2 id="t-entrega">Você termina sabendo o que corrigir primeiro</h2>
-        <div class="prose">
-          <p>Eu entro sem conhecer os atalhos do time e sigo o fluxo que combinamos, inclusive pelos caminhos que um cliente apressado ou desconfiado tomaria.</p>
-          <p>Cada problema chega <strong>com prova</strong>: o passo a passo para repetir, o que deveria acontecer e o que aconteceu, com captura de tela quando ela ajuda. Quem vai corrigir não precisa adivinhar.</p>
-          <p>Os achados vêm <strong>em ordem de correção</strong>. No topo fica o que ameaça dinheiro, dados ou a confiança do cliente. O que pode esperar aparece como algo que pode esperar.</p>
-          <p>Na auditoria completa, quando a correção fica pronta, eu <strong>testo de novo os pontos críticos</strong>.</p>
-        </div>
-      </div>
-    </section>
-
     <section class="wrap sample" id="exemplo" aria-labelledby="t-exemplo">
-      <div class="sample-head">
-        <h2 id="t-exemplo">Veja como um achado chega até você</h2>
-        <p class="tag">Exemplo anonimizado com dados fictícios. Produto, valores e resultados foram criados para mostrar o formato.</p>
-      </div>
-      <article class="report" aria-label="Exemplo anonimizado de diagnóstico">
-        <header>
-          <p>Sistema de agendamento com plano mensal</p>
-          <p>Fluxo testado: contratar o plano e entrar</p>
-        </header>
-        <div class="finding">
-          <p class="sev">Corrigir antes de cobrar</p>
-          <h3>Pagamento confirmado, mas a conta continua bloqueada</h3>
-          <dl>
-            <div><dt>Como repetir</dt><dd>Criar uma conta, escolher o plano mensal, pagar no ambiente de teste e fechar a aba antes de voltar ao sistema. Entrar de novo.</dd></div>
-            <div><dt>Deveria acontecer</dt><dd>O plano aparece ativo no próximo acesso.</dd></div>
-            <div><dt>Aconteceu</dt><dd>O sistema pede o pagamento outra vez. Repetiu em 4 de 4 tentativas.</dd></div>
-            <div><dt>O que está em jogo</dt><dd>Cliente cobrado sem receber, com chance de pagar em dobro ou pedir estorno.</dd></div>
-            <div><dt>Reteste</dt><dd>Corrigido. O acesso liberou mesmo com a aba fechada.</dd></div>
-          </dl>
-        </div>
-        <ol class="queue" start="2">
-          <li><h3>O cupom some entre o resumo e a cobrança</h3><p>Corrigir antes de cobrar</p></li>
-          <li><h3>Cartão recusado mostra só “erro inesperado”</h3><p>Corrigir em seguida</p></li>
-          <li><h3>O nome do plano aparece cortado em telas pequenas</h3><p>Pode esperar</p></li>
-        </ol>
+      <h2 id="t-exemplo">Você recebe cada problema com prova</h2>
+      <p class="intro">Em português claro, com o passo a passo para quem vai corrigir e o mais grave primeiro.</p>
+      <article class="report" aria-label="Exemplo de problema relatado, com dados fictícios">
+        <p class="sev">Corrigir antes de cobrar</p>
+        <h3>Pagamento confirmado, mas a conta continua bloqueada</h3>
+        <dl>
+          <div><dt>Como repetir</dt><dd>Escolher o plano mensal, pagar no ambiente de teste e fechar a aba antes de voltar ao sistema. Entrar de novo.</dd></div>
+          <div><dt>Deveria acontecer</dt><dd>O plano aparece ativo.</dd></div>
+          <div><dt>Aconteceu</dt><dd>O sistema pede o pagamento outra vez.</dd></div>
+          <div><dt>O que está em jogo</dt><dd>Cliente cobrado sem receber, com chance de pagar em dobro ou pedir estorno.</dd></div>
+        </dl>
       </article>
+      <p class="note">Exemplo com dados fictícios, criado para mostrar o formato.</p>
     </section>
 
-    <section class="wrap fit" aria-labelledby="t-fit">
-      <h2 id="t-fit">Nem todo produto precisa disso agora</h2>
-      <div class="fit-grid">
+    <section class="price" id="preco" aria-labelledby="t-preco">
+      <div class="wrap price-grid">
         <div>
-          <h3>Faz sentido se</h3>
-          <p>Você construiu com ajuda de IA, o produto parece pronto e a próxima etapa é cobrar ou mostrar para um cliente.</p>
-          <p>Seu estúdio ou software house vai entregar um projeto e quer que alguém de fora passe por ele antes do cliente.</p>
-          <p>Existe um fluxo que não pode falhar na frente de quem paga, como contratação, pagamento ou primeiro acesso.</p>
-        </div>
-        <div class="no">
-          <h3>Não faz sentido se</h3>
-          <p>Ainda não há nada para usar, só ideia ou protótipo de tela.</p>
-          <p>Você procura quem programe as correções. Eu encontro, comprovo e priorizo; quem corrige é o seu time.</p>
-          <p>O que você precisa é de um teste de invasão, um laudo de segurança ou uma certificação.</p>
-          <p>Não vai haver tempo para corrigir nada antes da data.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="proof" aria-labelledby="t-prova">
-      <div class="wrap proof-grid">
-        <div>
-          <h2 id="t-prova">Meu trabalho é testar o que envolve dinheiro dos outros</h2>
-          <p>São mais de 5 anos em QA. Testei pagamentos em maquininhas Android usadas no Brasil, no Chile e na Argentina, e fluxos de compra em e‑commerce de alto volume.</p>
-          <p>Não sou desenvolvedor e não vendo desenvolvimento. Sou especialista em qualidade e testes. Uso IA como ferramenta para ganhar tempo, e a decisão sobre o que é problema continua sendo minha.</p>
-          <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">Confira meu histórico no LinkedIn</a></p>
-        </div>
-        <figure class="score">
-          <figcaption>Quality Score da área em que atuei, em um trimestre</figcaption>
-          <div class="bar" style="--v:35%"><span>Antes</span><i></i><b>35%</b></div>
-          <div class="bar now" style="--v:76%"><span>Depois</span><i></i><b>76%</b></div>
-          <p>Resultado de equipe, do qual participei organizando testes, ciclos e métricas. Vem da minha experiência profissional, não de um cliente da QA Bits.</p>
-        </figure>
-      </div>
-    </section>
-
-    <section class="wrap price" id="precos" aria-labelledby="t-precos">
-      <h2 id="t-precos">Comece por um fluxo ou olhe até três</h2>
-      <p class="intro">Preço piloto, de lançamento da oferta. Os valores podem mudar depois desta fase.</p>
-      <div class="offers">
-        <article>
-          <h3>Um fluxo crítico</h3>
+          <h2 id="t-preco">Um fluxo testado de ponta a ponta</h2>
           <p class="val">R$&nbsp;297</p>
-          <p>Para tirar a dúvida sobre o caminho que mais preocupa você.</p>
+          <p>Preço piloto, de lançamento.</p>
+        </div>
+        <div>
           <ul>
-            <li>Um fluxo testado de ponta a ponta</li>
-            <li>Relatório curto com os achados</li>
-            <li>Prazo de 2 dias úteis depois do acesso</li>
+            <li>Você escolhe o caminho que não pode falhar, como se cadastrar e pagar.</li>
+            <li>Eu testo como um cliente testaria, sem conhecer os atalhos.</li>
+            <li>Você recebe um relatório curto em 2 dias úteis depois do acesso.</li>
           </ul>
-          <p class="out">Não inclui conversa longa nem reteste completo.</p>
-        </article>
-        <article class="full">
-          <h3>Auditoria completa</h3>
-          <p class="val">R$&nbsp;690</p>
-          <p>Para quem vai cobrar, lançar ou entregar e precisa olhar o conjunto.</p>
-          <ul>
-            <li>Até três fluxos combinados</li>
-            <li>Relatório priorizado</li>
-            <li>Conversa de até 30 minutos sobre os achados</li>
-            <li>Reteste dos problemas críticos</li>
-            <li>Prazo de 3 dias úteis depois do acesso</li>
-          </ul>
-          <p class="out">Você paga metade para começar e metade na entrega do relatório.</p>
-          <p class="deal"><strong>Se eu não encontrar pelo menos três problemas reproduzíveis e relevantes nos fluxos combinados, a segunda metade não é cobrada.</strong></p>
-        </article>
+          <a class="btn" href="https://wa.me/5516997031879?text=Ol%C3%A1%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits%20e%20quero%20conversar%20sobre%20um%20produto%20que%20estou%20para%20cobrar%2C%20lan%C3%A7ar%20ou%20entregar." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+          <p class="out">Não inclui a correção nem um novo teste depois dela. Também não é teste de invasão nem garantia de que não restam erros.</p>
+        </div>
       </div>
     </section>
 
-    <section class="wrap faq" id="duvidas" aria-labelledby="t-faq">
-      <h2 id="t-faq">Antes de me dar acesso</h2>
+    <section class="wrap about" aria-labelledby="t-quem">
       <div>
+        <h2 id="t-quem">Quem testa</h2>
+        <p>Sou André Cosolin. São mais de 5 anos em QA. Já testei pagamentos em maquininhas usadas no Brasil, no Chile e na Argentina, e compras em e‑commerce de alto volume.</p>
+        <p>Uso IA para ganhar tempo. A decisão sobre o que é problema continua sendo minha.</p>
+        <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">Confira meu histórico no LinkedIn</a></p>
+      </div>
+      <div class="faq">
         <details>
           <summary>Que acesso você precisa?</summary>
-          <p>O mesmo que um cliente teria: o endereço do produto e uma conta de teste. Se o fluxo envolve mais de um perfil, uma conta para cada. Não preciso do código e não peço a sua senha pessoal.</p>
+          <p>O mesmo que um cliente teria: o endereço do produto e uma conta de teste. Não preciso do código nem da sua senha pessoal.</p>
         </details>
         <details>
           <summary>Vai mexer com dados dos meus clientes?</summary>
-          <p>O teste usa dados fictícios, de preferência em um ambiente separado. Se algum dado real aparecer durante o trabalho, eu aviso você e não o reproduzo no relatório.</p>
+          <p>O teste usa dados fictícios. Se algum dado real aparecer, eu aviso você e não o reproduzo no relatório.</p>
         </details>
         <details>
           <summary>Como você testa pagamento sem cobrar ninguém?</summary>
-          <p>No ambiente de teste do seu meio de pagamento, o sandbox, com cartões de teste. Se ele ainda não estiver configurado, combinamos antes até onde dá para ir. Não faço cobrança real sem a sua autorização.</p>
+          <p>No ambiente de teste do seu meio de pagamento, com cartões de teste. Se ele não estiver configurado, combinamos antes até onde dá para ir. Não faço cobrança real sem a sua autorização.</p>
         </details>
-        <details>
-          <summary>Quando o prazo começa a contar?</summary>
-          <p>Quando o acesso funciona e os fluxos estão combinados. A partir daí são 2 dias úteis para um fluxo e 3 para a auditoria completa.</p>
-        </details>
-        <details>
-          <summary>O relatório serve para quem não é técnico?</summary>
-          <p>Serve. Cada achado diz em português claro o que acontece e o que está em jogo. O passo a passo para repetir vem junto, para quem vai corrigir.</p>
-        </details>
-        <details>
-          <summary>Depois do teste, posso dizer que não há erros?</summary>
-          <p>Não. Eu testo os fluxos combinados, no ambiente e na versão daquele momento. O relatório mostra o que encontrei e o que ficou de fora. Ele diminui o risco de uma surpresa, mas não elimina todos os problemas nem substitui uma avaliação de segurança.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="end" aria-labelledby="t-fim">
-      <div class="wrap">
-        <h2 id="t-fim">O que não pode falhar quando o cliente chegar?</h2>
-        <p>Me conte o que o produto faz e a data que está na sua cabeça. Se o teste não for útil agora, eu digo.</p>
-        <a class="btn" href="https://wa.me/5516997031879?text=Ol%C3%A1%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits%20e%20quero%20conversar%20sobre%20um%20produto%20que%20estou%20para%20cobrar%2C%20lan%C3%A7ar%20ou%20entregar." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
-        <p class="mail">Prefere e-mail? <a href="mailto:andre.cosolin@gmail.com">andre.cosolin@gmail.com</a></p>
       </div>
     </section>
   </main>
 
   <footer class="wrap foot">
     <p>QA Bits é o serviço independente de André Cosolin. Araraquara, SP, com atendimento remoto.</p>
-    <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+    <p><a href="mailto:andre.cosolin@gmail.com">andre.cosolin@gmail.com</a> <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
   </footer>
 </body>
 </html>
