@@ -14,7 +14,7 @@ André é especialista em qualidade e testes. Não atua como desenvolvedor e nã
 Preços de lançamento da oferta, definidos em 30/12/2026. Podem mudar.
 
 - Um fluxo crítico, R$ 297: relatório curto, em 2 dias úteis depois do acesso. Não inclui conversa longa nem reteste completo.
-- Auditoria completa de até três fluxos, R$ 690: relatório priorizado, conversa de até 30 minutos e reteste dos problemas críticos, em 3 dias úteis depois do acesso. Se não houver pelo menos três problemas reproduzíveis e relevantes nos fluxos combinados, a segunda metade não é cobrada.
+- Auditoria completa de até três fluxos, R$ 690: relatório priorizado, conversa de até 30 minutos e reteste dos problemas críticos, em 3 dias úteis depois do acesso. Pagamento: metade para começar e metade na entrega do relatório. Se não houver pelo menos três problemas reproduzíveis e relevantes nos fluxos combinados, a segunda metade não é cobrada.
 
 ## Experiência
 
