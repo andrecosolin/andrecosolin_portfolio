@@ -10,7 +10,7 @@
 - Removidos da página: simulação de erro 404, carrossel, lista de ferramentas, projetos e nomes de empregadores.
 - Página sem JavaScript. Os eventos de `ANALYTICS.md` deixam de existir na versão em português; nenhum provedor estava instalado.
 - Criados `llms.txt`, `logo-qabits.png` e `og-qabits.png`.
-- `index-en.html` mantém a oferta antiga, com `noindex`, fora do sitemap e sem link. `style.css` e `script.js` continuam porque ela os usa.
+- `index-en.html` refeita com a mesma oferta e o mesmo visual, com link entre os idiomas, no sitemap e sem `noindex`. `style.css`, `script.js` e `og-image.png` deixaram de ser usados e foram mantidos.
 
 ## 2026-12-07
 

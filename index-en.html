@@ -2,368 +2,133 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="QA consulting for critical-flow audits, risk diagnosis and prevention of failures in checkouts, Android apps and APIs. Diagnosis in up to 5 business days." />
-  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QA Bits | Test your product before you charge for it</title>
+  <meta name="description" content="André Cosolin, senior QA, uses your product the way a customer would and shows you what could cost you a sale. One flow for R$ 297, in 2 business days." />
   <link rel="canonical" href="https://qabits.netlify.app/index-en.html" />
   <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/" />
   <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/index-en.html" />
   <link rel="alternate" hreflang="x-default" href="https://qabits.netlify.app/" />
-  <title>QA.bits | Software Quality Consulting</title>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "André Cosolin",
-      "url": "https://qabits.netlify.app/index-en.html",
-      "jobTitle": "Senior QA Engineer and Quality Consultant",
-      "description": "QA consulting, critical-flow audits and risk diagnosis for digital products.",
-      "areaServed": "BR",
-      "sameAs": ["https://www.linkedin.com/in/andrecosolin/", "https://github.com/andrecosolin"]
-    }
-  </script>
+  <meta name="google-site-verification" content="0a6u-U_HS1AW7EAEq7D7ukA5fP4KlkNfljepVfi30XE" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="logo-qabits.png" />
+  <link rel="apple-touch-icon" href="logo-qabits.png" />
+
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="QA.bits | Software Quality Consulting" />
-  <meta property="og:description" content="Risk diagnosis for critical flows, checkouts, Android apps and APIs, with reproducible evidence in up to 5 business days." />
+  <meta property="og:site_name" content="QA Bits" />
   <meta property="og:url" content="https://qabits.netlify.app/index-en.html" />
-  <meta property="og:image" content="https://qabits.netlify.app/og-image.png" />
+  <meta property="og:title" content="Is your product ready for someone to pay for it?" />
+  <meta property="og:description" content="An independent look before you charge, launch or deliver. By André Cosolin, senior QA." />
+  <meta property="og:image" content="https://qabits.netlify.app/og-qabits-en.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="André Cosolin, QA consulting and critical flow audits" />
+  <meta property="og:image:alt" content="QA Bits: is your product ready for someone to pay for it?" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="pt_BR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="QA.bits | Software Quality Consulting" />
-  <meta name="twitter:description" content="Risk diagnosis for critical flows, checkouts, Android apps and APIs, with reproducible evidence in up to 5 business days." />
-  <meta name="twitter:image" content="https://qabits.netlify.app/og-image.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="qabits.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://qabits.netlify.app/#andre",
+        "name": "André Cosolin",
+        "jobTitle": "Senior QA",
+        "sameAs": ["https://www.linkedin.com/in/andrecosolin/", "https://github.com/andrecosolin"]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://qabits.netlify.app/#servico",
+        "name": "QA Bits",
+        "url": "https://qabits.netlify.app/index-en.html",
+        "serviceType": "Independent testing of digital products",
+        "description": "Testing of critical flows by a senior QA before you charge, launch or deliver, with a short report and reproducible evidence.",
+        "provider": { "@id": "https://qabits.netlify.app/#andre" },
+        "offers": [
+          { "@type": "Offer", "name": "One critical flow (pilot price)", "price": "297.00", "priceCurrency": "BRL" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <!-- INCIDENT SIMULATION: a quick QA experience before the portfolio -->
-  <div class="incident-demo" id="incidentDemo" role="dialog" aria-modal="true" aria-labelledby="incidentTitle" aria-describedby="incidentMessage" hidden>
-    <div class="incident-card">
-      <div class="login-brand"><span class="brand-logo-mark" aria-hidden="true"></span><span><b>QA.bits</b><small>by André Cosolin</small></span></div>
-      <div class="incident-popup" aria-live="polite">
-        <div class="incident-warning"><span class="incident-warning-icon">!</span><strong>TEMPORARY FAILURE</strong><span>The page did not respond.</span><b class="incident-warning-action">Recommended action: try again</b></div>
-        <div class="incident-icon" aria-hidden="true">!</div>
-        <p class="incident-kicker">Error 404</p>
-        <h2 id="incidentTitle">Could not load the portfolio</h2>
-        <p id="incidentMessage" class="incident-message">Try again to continue.</p>
-      </div>
-      <div class="incident-reveal" id="incidentReveal" aria-live="polite">
-        <strong>It was a simulation.</strong>
-        <p>But the feeling of finding something broken is real.</p>
-        <span>You just felt what a user feels when a product fails without explaining what happened. That is exactly the kind of experience I help prevent.</span>
-      </div>
-      <div class="incident-actions">
-        <button class="btn btn-primary incident-continue" id="incidentContinue" type="button">Try again</button>
-        <button class="incident-skip" id="incidentSkip" type="button">Enter portfolio</button>
-      </div>
-    </div>
-  </div>
-  <div class="scroll-bug" id="scrollBug" aria-hidden="true">
-    <span class="scroll-bug-label">BUG_ON_THE_MOVE</span>
-    <svg viewBox="0 0 90 70" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M45 19v-8M38 13l-7-7M52 13l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-      <ellipse cx="45" cy="37" rx="16" ry="21" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-width="2" />
-      <circle cx="39" cy="30" r="2.5" fill="currentColor" /><circle cx="51" cy="30" r="2.5" fill="currentColor" />
-      <path d="M29 29 15 21M28 39 10 39M30 49 16 58M61 29l14-8M62 39l18 0M60 49l14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-      <path class="scroll-bug-legs" d="M37 20v34M45 17v40M53 20v34" stroke="#FB7185" stroke-width="1.5" stroke-linecap="round" opacity=".8" />
-    </svg>
-  </div>
-  <nav class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#hero" class="nav-logo"><span class="brand-logo-mark" aria-hidden="true"></span><span class="nav-brand-main">QA.bits</span><span class="nav-brand-by">by André Cosolin</span></a>
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="index.html" lang="pt-BR" hreflang="pt-BR">Português</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip" href="#content">Skip to content</a>
 
-  <section class="hero" id="hero">
-    <div class="hero-grid"></div>
-    <div class="container hero-inner">
-      <div class="hero-break-visual" aria-hidden="true">
-        <span class="bug-tag bug-tag--one">BUG_500</span>
-        <span class="bug-tag bug-tag--two">AUTH_401</span>
-        <span class="bug-tag bug-tag--three">UI_021</span>
-        <span class="bug-tag bug-tag--four">API_422</span>
-        <svg viewBox="0 0 520 430" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="brokenPanelEn" x1="60" y1="50" x2="420" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8" stop-opacity=".2" /><stop offset="1" stop-color="#0F172A" stop-opacity=".05" /></linearGradient>
-            <filter id="softGlowEn" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8" /></filter>
-          </defs>
-          <path d="M418 54 490 28M433 76l62-3M427 101l47 24M86 374l-54 26M105 350l-70 8" stroke="#FB7185" stroke-width="2" stroke-linecap="round" opacity=".7" />
-          <circle cx="438" cy="57" r="18" fill="#FB7185" opacity=".13" filter="url(#softGlowEn)" />
-          <g opacity=".8">
-            <rect x="350" y="136" width="132" height="82" rx="12" fill="#0F172A" fill-opacity=".72" stroke="#38BDF8" stroke-opacity=".42" />
-            <text x="366" y="158" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.5">QA FINDINGS</text>
-            <text x="366" y="190" fill="#E0F2FE" font-family="ui-monospace, monospace" font-size="25" font-weight="700">03</text>
-            <text x="402" y="190" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">issues found</text>
-            <path d="M366 202h87" stroke="#38BDF8" stroke-opacity=".35" />
-          </g>
-          <g opacity=".76">
-            <rect x="18" y="222" width="136" height="96" rx="12" fill="#0F172A" fill-opacity=".72" stroke="#FB7185" stroke-opacity=".4" />
-            <text x="34" y="245" fill="#FDA4AF" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.5">FAILED CHECKS</text>
-            <circle cx="37" cy="267" r="4" fill="#FB7185" /><path d="M49 267h74" stroke="#FDA4AF" stroke-opacity=".55" />
-            <circle cx="37" cy="287" r="4" fill="#FB7185" /><path d="M49 287h57" stroke="#FDA4AF" stroke-opacity=".4" />
-            <circle cx="37" cy="307" r="4" fill="#38BDF8" /><path d="M49 307h83" stroke="#7DD3FC" stroke-opacity=".45" />
-          </g>
-          <path d="M350 176 314 186M154 260l-20 6" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 6" opacity=".6" />
-          <g transform="rotate(-7 255 215)">
-            <rect x="54" y="48" width="374" height="286" rx="22" fill="url(#brokenPanelEn)" stroke="currentColor" stroke-width="2" />
-            <path d="M54 103h374" stroke="currentColor" stroke-width="2" />
-            <circle cx="82" cy="76" r="6" fill="#FB7185" /><circle cx="103" cy="76" r="6" fill="currentColor" opacity=".5" /><circle cx="124" cy="76" r="6" fill="currentColor" opacity=".25" />
-            <rect x="88" y="137" width="126" height="12" rx="6" fill="currentColor" opacity=".3" /><rect x="88" y="163" width="182" height="9" rx="4.5" fill="currentColor" opacity=".16" /><rect x="88" y="184" width="146" height="9" rx="4.5" fill="currentColor" opacity=".16" />
-            <rect x="88" y="227" width="112" height="31" rx="8" fill="#FB7185" opacity=".18" stroke="#FB7185" stroke-width="1.5" /><path d="M112 243h62" stroke="#FB7185" stroke-width="2" stroke-linecap="round" />
-            <path d="M287 139 267 195l31 12-24 73 70-96-34-11 27-54-50 20Z" fill="#FB7185" opacity=".16" /><path d="m287 139-20 56 31 12-24 73 70-96-34-11 27-54-50 20Z" stroke="#FB7185" stroke-width="2.5" stroke-linejoin="round" />
-            <path d="M247 111 228 150l24 11-15 41M250 202l-17 38 26 14" stroke="#FB7185" stroke-width="3" stroke-linecap="round" opacity=".85" />
-            <text x="293" y="306" fill="#FB7185" font-family="ui-monospace, monospace" font-size="16" font-weight="700" letter-spacing="3">BUG_500</text>
-          </g>
-          <path d="m393 329 27 12-17 24-30-10 20-26ZM76 100l-23-16 18-21 26 12-21 25Z" fill="currentColor" opacity=".7" />
-          <path d="M409 344l19 9M399 357l16 7M88 83l-13-9M79 96l-16-7" stroke="#FB7185" stroke-width="2" stroke-linecap="round" />
-        </svg>
+  <header class="top wrap">
+    <a class="brand" href="#content" aria-label="QA Bits, home">
+      <img src="logo-qabits.png" width="40" height="40" alt="" />
+      <span>QA Bits</span>
+    </a>
+    <a class="lang" href="./" lang="pt-BR" hreflang="pt-BR">Português</a>
+  </header>
+
+  <main id="content" tabindex="-1">
+
+    <section class="hero wrap">
+      <div>
+        <h1>Is your product ready for someone to pay for it?</h1>
+        <p class="lead">I test your website, system or app the way a customer would use it and show you, with proof, what to fix before you charge, launch or deliver.</p>
+        <a class="btn" href="https://wa.me/5516997031879?text=Hi%2C%20Andr%C3%A9.%20I%20saw%20the%20QA%20Bits%20website%20and%20would%20like%20to%20talk%20about%20a%20product%20I%20am%20about%20to%20charge%20for%2C%20launch%20or%20deliver." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+        <p class="by">André Cosolin, senior QA. You talk to me, and I do the testing.</p>
       </div>
-      <div class="hero-eyebrow"><span class="status-dot"></span> QA CONSULTING · RISK AND CRITICAL FLOW AUDITS</div>
-      <h1 class="hero-headline">Find the failure<br /><span class="line-2">before it costs a sale.</span></h1>
-      <p class="hero-sub">I audit checkouts, Android apps, APIs and critical journeys before your customer finds the problem. In up to 5 business days, you get prioritized risks, reproducible evidence and a clear path to fix them.</p>
-      <div class="hero-ctas">
-        <a href="#contact" class="btn btn-primary" data-track="hero_cta_click" data-track-location="hero-primary">Talk about my product</a>
-        <a href="#deliverable" class="btn btn-outline" data-track="diagnostic_view" data-track-location="hero-secondary">See the diagnosis</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">years in QA</span></div>
-        <div class="stat-sep"></div>
-        <div class="stat"><span class="stat-num">35→76%</span><span class="stat-label">quality score in one quarter</span></div>
-        <div class="stat-sep"></div>
-        <div class="stat"><span class="stat-num">Senior</span><span class="stat-label">QA experience</span></div>
-      </div>
-      <div class="hero-command" aria-label="QA review summary">
-        <div class="hero-command-head"><span><i></i> QA REVIEW / LIVE</span><span>AC_001</span></div>
-        <div class="hero-command-body">
-          <div class="hero-signal"><span class="hero-signal-ring"></span><strong>Quality<br />in motion</strong></div>
-          <div class="hero-command-lines">
-            <div><span>critical flows</span><b>03</b></div>
-            <div><span>reproducible evidence</span><b>100%</b></div>
-            <div><span>risk before the user</span><b class="hero-command-accent">detected</b></div>
-          </div>
+      <div class="desk">
+        <div class="window">
+        <h2 class="bar">One flow tested end to end</h2>
+        <div class="pane">
+        <p class="val">R$&nbsp;297</p>
+        <ul>
+          <li>You choose the path that cannot fail, such as signing up and paying.</li>
+          <li>You get a short report, most serious problems first.</li>
+          <li>Ready 2 business days after I get access.</li>
+        </ul>
+        <p class="out">Pilot price, in Brazilian reais. Fixing the problems and retesting afterwards are not included.</p>
         </div>
-        <div class="hero-command-foot"><span>AUDIT + EXPLORATION + API</span><span class="hero-live-dot"></span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="incident-optional" id="qa-experience" aria-labelledby="incidentOptionalTitle">
-    <div class="container incident-optional-inner">
-      <div><span class="section-tag">Optional demonstration</span><h2 id="incidentOptionalTitle">Experience what your customer feels when a flow fails.</h2><p>A short simulation showing why clear error messages are part of product quality.</p></div>
-      <button class="btn btn-outline" id="incidentTrigger" type="button" data-track="error_demo_start" data-track-location="optional-demo">Try the simulation</button>
-    </div>
-  </section>
-
-  <section class="authority-strip" aria-label="Experience and authority">
-    <div class="container authority-grid">
-      <div class="authority-item"><span class="authority-index">01</span><div><strong>Mission critical</strong><p>SmartPOS payment apps across 7 to 8 Android models in Brazil, Chile and Argentina.</p></div></div>
-      <div class="authority-item"><span class="authority-index">02</span><div><strong>High volume</strong><p>Complex e-commerce purchase flows at KaBuM!.</p></div></div>
-      <div class="authority-item"><span class="authority-index">03</span><div><strong>Process thinking</strong><p>More than 7 years in operations at Embraer, CPFL Energia and Cutrale.</p></div></div>
-      <div class="authority-item authority-item--metric"><span class="authority-index">04</span><div><strong>Measured impact</strong><p><b>35% → 76%</b> Quality Score in one quarter.</p></div></div>
-    </div>
-  </section>
-
-  <section class="section sobre" id="about">
-    <div class="container">
-      <div class="sobre-wrap">
-        <div class="sobre-left">
-          <div class="sobre-avatar"><span class="sobre-avatar-fallback">AC</span></div>
-          <span class="section-tag">About</span>
-          <h2 class="section-title">QA that understands the product, not just the bug.</h2>
-        </div>
-        <div class="sobre-right">
-          <div class="about-carousel" id="aboutCarousel" tabindex="0" aria-label="About André Cosolin">
-            <div class="about-carousel-top">
-              <span class="about-carousel-counter" data-about-counter>01 / 06</span>
-              <div class="about-carousel-progress" aria-hidden="true"><span data-about-progress></span></div>
-              <span class="about-carousel-topic" data-about-topic>WHO I AM</span>
-            </div>
-            <div class="about-slides" aria-live="polite">
-              <article class="about-slide is-active" data-about-slide data-topic="WHO I AM">
-                <p>Hi, I am <span class="highlight">André Cosolin</span>, a Senior QA Engineer based in <span class="highlight">Araraquara, Brazil</span>.</p>
-                <p>My main focus is manual and exploratory testing for digital payments, e-commerce, Android apps and APIs. I work remotely with teams in Brazil and abroad, with a clear scope and deliverables agreed from the start.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="EXPERIENCE">
-                <p>I started at <span class="highlight">Newcon Software</span> with manual functional testing and test cycle organization in Jira.</p>
-                <p>I later spent more than two years at <span class="highlight">KaBuM!</span>, testing high-traffic e-commerce flows, including its Build Your PC configurator. I also worked with Playwright, Locust and SQL.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="IMPACT">
-                <p>After that, I worked through <span class="highlight">Sensedia</span> on a SmartPOS project for <span class="highlight">Getnet</span>. I now work with payment apps across 7 to 8 Android terminal models used in Brazil, Chile and Argentina.</p>
-                <p>I validate REST APIs with Postman and SQL, prepare clear scenarios and bug reports, and helped raise the domain's Quality Score from <span class="highlight">35% to 76% in one quarter</span>.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="HOW I WORK">
-                <p>I focus on understanding expected behavior, exploring user flows and documenting findings in a useful way.</p>
-                <p>I also use AI to help create automated tests. Choosing scenarios, reviewing code and validating results remain my responsibility.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="DIFFERENTIATOR">
-                <p>Before moving into technology, I spent more than seven years coordinating logistics and industrial operations at companies including <span class="highlight">Embraer, CPFL Energia and Cutrale</span>.</p>
-                <p>That experience shaped the way I look at end to end processes, operational bottlenecks and the impact of software issues on customers.</p>
-              </article>
-              <article class="about-slide" data-about-slide data-topic="EDUCATION">
-                <p>I am pursuing a postgraduate program in Software Quality Engineering and Testing at <span class="highlight">PUC Minas</span>. I also hold an <span class="highlight">MBA in Project Management</span> and a degree in Information Security from <span class="highlight">Fatec</span>.</p>
-                <p>My deliverable is a clear quality and risk diagnosis. Manual testing, automation and QA organization are means selected according to the project.</p>
-              </article>
-            </div>
-            <div class="about-carousel-controls">
-              <button type="button" class="about-carousel-arrow" data-about-prev aria-label="Previous slide">←</button>
-              <div class="about-carousel-dots" role="tablist" aria-label="About navigation">
-                <button type="button" class="about-carousel-dot is-active" data-about-to="0" aria-label="Go to slide 1" aria-pressed="true"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="1" aria-label="Go to slide 2" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="2" aria-label="Go to slide 3" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="3" aria-label="Go to slide 4" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="4" aria-label="Go to slide 5" aria-pressed="false"></button>
-                <button type="button" class="about-carousel-dot" data-about-to="5" aria-label="Go to slide 6" aria-pressed="false"></button>
-              </div>
-              <button type="button" class="about-carousel-arrow" data-about-next aria-label="Next slide">→</button>
-            </div>
-          </div>
-          <div class="sobre-escopo">
-            <p class="escopo-title">Ways I can help</p>
-            <ul class="escopo-list">
-              <li><span class="escopo-item-title">Risk diagnosis for up to 3 flows</span>A short audit of agreed user flows, with evidence, reproduction steps and findings prioritized by impact.</li>
-              <li><span class="escopo-item-title">Audits for web, Android and APIs</span>Diagnosis of key user flows, integrations and REST endpoints based on an agreed scope.</li>
-              <li><span class="escopo-item-title">AI assisted QA acceleration</span>I use AI tools to support test data and automation when appropriate, then review scenarios, scripts and results.</li>
-            </ul>
-          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section servicos" id="services">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Solutions</span><h2 class="section-title">Quality products that reduce risk</h2></div>
-      <div class="cards-grid">
-        <div class="card card-featured"><p class="card-num">01</p><div class="card-icon">QA</div><span class="card-kicker">Main offer · 5 business days</span><h3>Risk and conversion diagnosis</h3><p>Audit of up to 3 critical flows, such as signup, login and checkout. You receive an impact-prioritized risk map, reproducible evidence and clarity on what to fix first.</p><a href="#deliverable" class="card-action" data-track="service_click" data-track-location="service-01">See a delivery example →</a></div>
-        <div class="card"><p class="card-num">02</p><div class="card-icon">EX</div><h3>Exploratory audit and resilience</h3><p>I simulate real scenarios, edge cases and silent failures that superficial checks may miss and that can interrupt important journeys.</p></div>
-        <div class="card"><p class="card-num">03</p><div class="card-icon">API</div><h3>API and integration validation</h3><p>I check contracts, payloads, status codes and business rules in REST endpoints, with findings that help teams investigate and fix issues.</p></div>
-        <div class="card"><p class="card-num">04</p><div class="card-icon">AI</div><h3>AI assisted QA acceleration</h3><p>I use AI to support test data and automation script creation, with senior supervision of critical rules and validation of results.</p></div>
-        <div class="card"><p class="card-num">05</p><div class="card-icon">QA</div><h3>QA governance and setup</h3><p>I organize scenarios, cycles, metrics and records in Jira, Zephyr Scale or Azure DevOps to make quality work more predictable.</p></div>
-      </div>
-    </div>
-  </section>
+    <!-- The letters Q and A in ASCII: 01010001 01000001 -->
+    <div class="wrap"><div class="bits" aria-hidden="true"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
 
-  <section class="section situacoes" id="situations">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">When it makes sense</span><h2 class="section-title">Problems worth investigating</h2><p class="section-sub">If one of these situations feels familiar, a short audit can help separate perception from evidence.</p></div>
-      <div class="situacoes-grid">
-        <div class="situacao-card"><span>01</span><h3>Some users cannot log in</h3><p>Reports keep coming in, but nobody can reproduce the problem reliably.</p></div>
-        <div class="situacao-card"><span>02</span><h3>People stop before payment</h3><p>The funnel seems to work, but it is unclear where the journey loses momentum.</p></div>
-        <div class="situacao-card"><span>03</span><h3>A new release breaks on Android</h3><p>Behavior changes between devices, versions or usage conditions.</p></div>
-        <div class="situacao-card"><span>04</span><h3>An integration creates rework</h3><p>APIs return inconsistent data or errors arrive too late.</p></div>
-        <div class="situacao-card"><span>05</span><h3>The team ships without QA capacity</h3><p>Features move forward, but important flows do not get enough validation.</p></div>
-        <div class="situacao-card"><span>06</span><h3>Support keeps hearing the same reports</h3><p>The signals are there, but the investigation still lacks structure.</p></div>
+    <section class="wrap about" aria-labelledby="t-who">
+      <div>
+        <h2 id="t-who">Who does the testing</h2>
+        <p>I’m André Cosolin, with more than 5 years in QA. I have tested payments on card machines used in Brazil, Chile and Argentina, and purchases in high-volume e‑commerce.</p>
+        <p>I use AI to save time. Deciding what counts as a problem is still up to me.</p>
+        <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">See my background on LinkedIn</a></p>
       </div>
-    </div>
-  </section>
+      <div class="faq">
+        <details>
+          <summary>What access do you need?</summary>
+          <p>The same a customer would have: the product’s address and a test account. I don’t need the code or your personal password.</p>
+        </details>
+        <details>
+          <summary>Will you touch my customers’ data?</summary>
+          <p>The test uses made-up data. If any real data shows up, I tell you and keep it out of the report.</p>
+        </details>
+        <details>
+          <summary>How do you test payments without charging anyone?</summary>
+          <p>In your payment provider’s test environment, with test cards. If it isn’t set up, we agree beforehand how far I can go. I never make a real charge without your permission.</p>
+        </details>
+        <details>
+          <summary>After the test, can I say there are no bugs?</summary>
+          <p>No. I test the agreed flow, in the version available at that time. That lowers the risk of surprises, but it doesn’t remove every bug or replace a security test.</p>
+        </details>
+      </div>
+    </section>
+  </main>
 
-  <section class="section processo" id="process">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">How it works</span><h2 class="section-title">From context to diagnosis</h2><p class="section-sub">A short process, with agreed scope and clear communication at each step.</p></div>
-      <div class="processo-grid">
-        <div class="processo-step"><span>01</span><h3>Understand</h3><p>We discuss the product, its users and the flows that deserve attention.</p></div>
-        <div class="processo-step"><span>02</span><h3>Scope</h3><p>We align environments, access, limits, timing and deliverables.</p></div>
-        <div class="processo-step"><span>03</span><h3>Validate</h3><p>I investigate authorized behavior and record reproducible evidence.</p></div>
-        <div class="processo-step"><span>04</span><h3>Diagnose</h3><p>You receive prioritized risks, recommendations, limitations and next steps.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section entregavel" id="deliverable">
-    <div class="container entregavel-layout">
-      <div class="section-header"><span class="section-tag">See what you receive</span><h2 class="section-title">A diagnosis the team can use</h2><p class="section-sub">The result is not a loose bug list. It is organized information that helps product and engineering decide what to do first.</p></div>
-      <div class="report-demo" data-track="diagnostic_view" data-track-location="sample-report">
-        <div class="report-demo-head"><span>QA.bits / DEMONSTRATIVE DIAGNOSIS</span><b>EXAMPLE</b></div>
-        <div class="report-demo-summary"><span class="report-risk-mark">!</span><div><strong>High risk in checkout</strong><p>The flow allows the user to continue after an inconclusive payment response.</p></div><span class="report-priority">P1</span></div>
-        <div class="report-demo-grid"><div><small>Expected result</small><p>The user gets a clear confirmation or can try again.</p></div><div><small>Observed result</small><p>The screen stays in processing without explaining the next step.</p></div></div>
-        <details><summary>See the diagnosis structure</summary><ul><li>Executive summary and evaluated scope</li><li>Environment, flow and reproduction steps</li><li>Impact, priority and evidence</li><li>Recommendation, limitation and next step</li></ul></details>
-        <p class="report-disclaimer">Fictional example used to demonstrate the format. It does not represent client data.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section stack" id="tools">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Method</span><h2 class="section-title">Tools in service of decisions</h2><p class="section-sub">Analysis defines what needs to be validated. Exploration, APIs, automation and AI are means to turn risk into a clear decision.</p></div>
-      <div class="stack-tags">
-        <span class="tag">Postman</span><span class="tag">Jira</span><span class="tag">Zephyr Scale</span><span class="tag">Azure DevOps</span><span class="tag">REST API</span><span class="tag">BDD / Gherkin</span><span class="tag">SQL</span><span class="tag">Appium</span><span class="tag">Espresso</span><span class="tag">Playwright</span><span class="tag">Locust</span><span class="tag">GitHub Copilot</span><span class="tag">Claude</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section diferenciais" id="why-me">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Why work with me</span><h2 class="section-title">Practical experience, clear communication</h2></div>
-      <div class="diff-grid">
-        <div class="diff-card"><div class="diff-icon">01</div><div><h4>Real Android payment devices</h4><p>Experience testing payment terminals where hardware and software need to work together.</p></div></div>
-        <div class="diff-card"><div class="diff-icon">02</div><div><h4>AI as a support tool</h4><p>AI can speed up test creation, while scenarios and results still get reviewed by a QA professional.</p></div></div>
-        <div class="diff-card"><div class="diff-icon">03</div><div><h4>Operations background</h4><p>More than seven years in industrial and logistics operations, with a focus on process improvement.</p></div></div>
-        <div class="diff-card"><div class="diff-icon">04</div><div><h4>Clear bug reports</h4><p>Findings include practical details that help developers reproduce and understand the issue.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section projetos" id="projects">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Work</span><h2 class="section-title">Applied experience and lab</h2><p class="section-sub">See the contexts where I worked and public technical projects that show how I think about flows, risks and evidence.</p></div>
-      <p class="project-group-label">Case studies and applied experience</p>
-      <div class="projetos-grid">
-        <div class="projeto-card projeto-card--case"><div class="projeto-header"><div class="projeto-icon">SP</div><div class="projeto-badges"><span class="badge">Anonymized case</span><span class="badge">Android</span><span class="badge">APIs</span></div></div><h3>Multi-country SmartPOS ecosystem</h3><p>Experience in a payment environment with 7 to 8 Android terminal models used in Brazil, Chile and Argentina, validating journeys, APIs and business rules.</p><div class="case-result"><strong>35% → 76%</strong><span>Quality Score in one quarter</span></div></div>
-        <div class="projeto-card projeto-card--case"><div class="projeto-header"><div class="projeto-icon">EC</div><div class="projeto-badges"><span class="badge">Professional experience</span><span class="badge">E-commerce</span></div></div><h3>High-volume e-commerce</h3><p>Validation of complex purchase flows and the Build Your PC configurator in a high-traffic environment, combining exploration, data and conversion thinking.</p><div class="case-result"><strong>Critical flows</strong><span>Purchase, configuration and checkout</span></div></div>
-      </div>
-      <p class="project-group-label project-group-label--lab">Technical lab and own products</p>
-      <div class="projetos-grid">
-        <div class="projeto-card"><div class="projeto-header"><div class="projeto-icon">PW</div><div class="projeto-badges"><span class="badge">Playwright</span><span class="badge">TypeScript</span></div></div><h3>8flow CRM: E2E Tests</h3><p>An end to end test suite for a CRM, with Page Object Model, critical user flows and environment configuration.</p><a href="https://github.com/andrecosolin/8flow-e2e-tests" target="_blank" rel="noopener noreferrer" class="projeto-link">View repository</a></div>
-        <div class="projeto-card"><div class="projeto-header"><div class="projeto-icon">PW</div><div class="projeto-badges"><span class="badge">Playwright</span><span class="badge">TypeScript</span></div></div><h3>Playwright: task tests</h3><p>A practice project with tests for task creation, validation, completion and deletion. Includes API helpers and a Playwright and TypeScript test structure.</p><a href="https://github.com/andrecosolin/QAExperiencePlayWright" target="_blank" rel="noopener noreferrer" class="projeto-link">View repository</a></div>
-        <div class="projeto-card"><div class="projeto-header"><div class="projeto-icon">RF</div><div class="projeto-badges"><span class="badge">Robot Framework</span></div></div><h3>QAWeek project</h3><p>A small Robot Framework automation project presented at an internal QA event at KaBuM!.</p><a href="https://github.com/andrecosolin/ProjetoQAWeek" target="_blank" rel="noopener noreferrer" class="projeto-link">View repository</a></div>
-        <div class="projeto-card projeto-card--destaque"><div class="projeto-header"><div class="projeto-icon">QA</div><div class="projeto-badges"><span class="badge">Next.js</span><span class="badge">Supabase</span><span class="badge">Own product</span></div></div><h3>ElloJob: job opportunity portal</h3><p>My own product, built with AI support using Next.js, TypeScript and Supabase. The repository includes a complete map of the user flows (posting, search, editing and removal), with error states, known risks and automation priorities.</p><div class="projeto-links"><a href="https://ellojob.vercel.app" target="_blank" rel="noopener noreferrer" class="projeto-link">View app</a><a href="https://github.com/andrecosolin/ellojob" target="_blank" rel="noopener noreferrer" class="projeto-link projeto-link--secondary">View code</a></div></div>
-        <div class="projeto-card"><div class="projeto-header"><div class="projeto-icon">ER</div><div class="projeto-badges"><span class="badge">JavaScript</span><span class="badge">Automation</span></div></div><h3>Edital Radar</h3><p>A public project that collects Brazilian public funding calls and generates an automated weekly newsletter with GitHub Actions.</p><a href="https://github.com/andrecosolin/edital-radar" target="_blank" rel="noopener noreferrer" class="projeto-link">View repository</a></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section faq" id="faq">
-    <div class="container faq-layout">
-      <div class="section-header"><span class="section-tag">FAQ</span><h2 class="section-title">Questions worth answering early</h2></div>
-      <div class="faq-list">
-        <details><summary>Do I need an internal QA team to hire you?</summary><p>No. The diagnosis can support a product or engineering team that needs a focused and organized investigation.</p></details>
-        <details><summary>Do I need to share source code?</summary><p>Not necessarily. The scope can start with the flows available in the agreed environment. Code, logs or documentation are only used when useful and authorized.</p></details>
-        <details><summary>Does the service include fixing the issues?</summary><p>The focus is to identify, evidence, prioritize and recommend. Implementation remains with the team responsible for the product.</p></details>
-        <details><summary>How is the budget defined?</summary><p>I consider flows, environments, access, timing and investigation depth. The value is discussed after the initial context.</p></details>
-        <details><summary>Can I hire ongoing support?</summary><p>Yes. We can evaluate new releases, fix validation or a QA routine according to the need. That is discussed after the first scope.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="section contato" id="contact">
-    <div class="container">
-      <div class="section-header"><span class="section-tag">Contact</span><h2 class="section-title">Let's talk about<br /><span class="gradient-text">your product risk</span></h2><p class="section-sub">Tell me which product, journey or critical flow you want to protect. I help turn uncertainty into a clear, actionable diagnosis.</p></div>
-      <div class="contato-links-center">
-        <a href="https://wa.me/5516997031879?text=Hello%2C%20I%20found%20QA.bits%20through%20the%20portfolio%20and%20would%20like%20to%20discuss%20validating%20a%20digital%20product." target="_blank" rel="noopener noreferrer" class="contact-link whatsapp" data-track="whatsapp_click" data-track-location="contact">WhatsApp</a>
-        <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer" class="contact-link linkedin" data-track="linkedin_click" data-track-location="contact">LinkedIn</a>
-        <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer" class="contact-link instagram" data-track="instagram_click" data-track-location="contact">QA.bits on Instagram</a>
-        <a href="mailto:andre.cosolin@gmail.com" class="contact-link email" data-track="email_click" data-track-location="contact">Email</a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer"><div class="container footer-inner"><a href="#hero" class="nav-logo"><span class="brand-logo-mark" aria-hidden="true"></span><span class="nav-brand-main">QA.bits</span><span class="nav-brand-by">by André Cosolin</span></a><p class="footer-location">Brazil · Remote support in Brazil and abroad</p><div class="footer-links"><a href="index.html" lang="pt-BR" hreflang="pt-BR">Português</a><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/andrecosolin" target="_blank" rel="noopener noreferrer">GitHub</a></div><p class="footer-copy">© 2026 André Cosolin · QA consulting and critical flow audits</p></div></footer>
-  <script src="script.js"></script>
+  <footer class="wrap foot">
+    <p class="mark">QA Bits</p>
+    <p><a href="mailto:andre.cosolin@gmail.com">Email</a> <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+  </footer>
 </body>
 </html>

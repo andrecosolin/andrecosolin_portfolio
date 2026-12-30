@@ -30,6 +30,7 @@ Preço de lançamento, definido em 30/12/2026. Pode mudar.
 ## Contato
 
 - Site: https://qabits.netlify.app/
+- English: https://qabits.netlify.app/index-en.html
 - WhatsApp: https://wa.me/5516997031879
 - E-mail: andre.cosolin@gmail.com
 - LinkedIn: https://www.linkedin.com/in/andrecosolin/
