@@ -26,7 +26,6 @@ Preço de lançamento, definido em 30/12/2026. Pode mudar.
 - O teste cobre os fluxos, o ambiente e a versão combinados. Não garante ausência de erros.
 - Não é teste de invasão, laudo de segurança nem certificação.
 - Usa dados fictícios. Pagamentos são testados em sandbox.
-- O diagnóstico mostrado no site é um exemplo anonimizado com dados fictícios.
 
 ## Contato
 

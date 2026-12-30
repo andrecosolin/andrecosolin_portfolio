@@ -63,85 +63,26 @@
       <img src="logo-qabits.png" width="40" height="40" alt="" />
       <span>QA Bits</span>
     </a>
-    <nav aria-label="Principal">
-      <a href="#exemplo">Exemplo</a>
-      <a href="#preco">Preço</a>
-    </nav>
   </header>
 
   <main id="conteudo" tabindex="-1">
 
     <section class="hero wrap">
-      <div class="hero-copy">
+      <div>
         <h1>Seu produto está pronto para alguém pagar por ele?</h1>
-        <p class="lead">Quem constrói não deveria ser o único a testar. Eu uso o produto como um cliente de verdade usaria e mostro o que pode custar uma venda, antes que o primeiro cliente descubra.</p>
+        <p class="lead">Eu testo seu site, sistema ou app como um cliente usaria e mostro, com prova, o que corrigir antes de cobrar, lançar ou entregar.</p>
         <a class="btn" href="https://wa.me/5516997031879?text=Ol%C3%A1%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits%20e%20quero%20conversar%20sobre%20um%20produto%20que%20estou%20para%20cobrar%2C%20lan%C3%A7ar%20ou%20entregar." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
         <p class="by">André Cosolin, QA sênior. É comigo que você fala e sou eu quem testa.</p>
       </div>
-      <figure class="clash">
-        <div class="seen">
-          <p>O cliente aceitou</p>
-          <strong>R$&nbsp;1.200,00</strong>
-        </div>
-        <div class="real">
-          <p>O sistema registrou</p>
-          <strong>R$&nbsp;1.020,00</strong>
-        </div>
-        <figcaption><b>R$&nbsp;180,00 a menos e nenhum aviso na tela.</b> Cena ilustrativa, com valores fictícios.</figcaption>
-      </figure>
-    </section>
-
-    <section class="wrap scenes" aria-labelledby="t-cenas">
-      <h2 id="t-cenas">Para você funciona. E para o cliente?</h2>
-      <ul>
-        <li>
-          <h3>O link abre para você. Para ele, não.</h3>
-          <p>Você estava logado quando testou. Ele encontra uma tela de erro e talvez nem avise.</p>
-        </li>
-        <li>
-          <h3>A cobrança saiu sem ninguém confirmar.</h3>
-          <p>O contato seguinte é um pedido de estorno.</p>
-        </li>
-        <li>
-          <h3>Um usuário abriu os dados de outro.</h3>
-          <p>Bastou mudar um número no endereço da página.</p>
-        </li>
-      </ul>
-      <p class="note">Situações ilustrativas. Nenhuma delas descreve um cliente da QA Bits.</p>
-    </section>
-
-    <section class="wrap sample" id="exemplo" aria-labelledby="t-exemplo">
-      <h2 id="t-exemplo">Você recebe cada problema com prova</h2>
-      <p class="intro">Em português claro, com o passo a passo para quem vai corrigir e o mais grave primeiro.</p>
-      <article class="report" aria-label="Exemplo de problema relatado, com dados fictícios">
-        <p class="sev">Corrigir antes de cobrar</p>
-        <h3>Pagamento confirmado, mas a conta continua bloqueada</h3>
-        <dl>
-          <div><dt>Como repetir</dt><dd>Escolher o plano mensal, pagar no ambiente de teste e fechar a aba antes de voltar ao sistema. Entrar de novo.</dd></div>
-          <div><dt>Deveria acontecer</dt><dd>O plano aparece ativo.</dd></div>
-          <div><dt>Aconteceu</dt><dd>O sistema pede o pagamento outra vez.</dd></div>
-          <div><dt>O que está em jogo</dt><dd>Cliente cobrado sem receber, com chance de pagar em dobro ou pedir estorno.</dd></div>
-        </dl>
-      </article>
-      <p class="note">Exemplo com dados fictícios, criado para mostrar o formato.</p>
-    </section>
-
-    <section class="price" id="preco" aria-labelledby="t-preco">
-      <div class="wrap price-grid">
-        <div>
-          <h2 id="t-preco">Um fluxo testado de ponta a ponta</h2>
-          <p class="val">R$&nbsp;297</p>
-          <p>Preço piloto, de lançamento.</p>
-        </div>
-        <div>
-          <ul>
-            <li>Você escolhe o caminho que não pode falhar, como se cadastrar e pagar.</li>
-            <li>Eu testo como um cliente testaria, sem conhecer os atalhos.</li>
-            <li>Você recebe um relatório curto em 2 dias úteis depois do acesso.</li>
-          </ul>
-          <a class="btn" href="https://wa.me/5516997031879?text=Ol%C3%A1%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits%20e%20quero%20conversar%20sobre%20um%20produto%20que%20estou%20para%20cobrar%2C%20lan%C3%A7ar%20ou%20entregar." target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
-          <p class="out">Não inclui a correção nem um novo teste depois dela. Também não é teste de invasão nem garantia de que não restam erros.</p>
-        </div>
+      <div class="offer">
+        <h2>Um fluxo testado de ponta a ponta</h2>
+        <p class="val">R$&nbsp;297</p>
+        <ul>
+          <li>Você escolhe o caminho que não pode falhar, como se cadastrar e pagar.</li>
+          <li>Você recebe um relatório curto, com o mais grave primeiro.</li>
+          <li>Fica pronto em 2 dias úteis depois do acesso.</li>
+        </ul>
+        <p class="out">Preço piloto. Não inclui a correção nem um novo teste depois dela.</p>
       </div>
     </section>
 
@@ -164,6 +105,10 @@
         <details>
           <summary>Como você testa pagamento sem cobrar ninguém?</summary>
           <p>No ambiente de teste do seu meio de pagamento, com cartões de teste. Se ele não estiver configurado, combinamos antes até onde dá para ir. Não faço cobrança real sem a sua autorização.</p>
+        </details>
+        <details>
+          <summary>Depois do teste, posso dizer que não há erros?</summary>
+          <p>Não. Eu testo o fluxo combinado, na versão daquele momento. Isso diminui o risco de surpresa, mas não elimina todos os erros nem substitui um teste de segurança.</p>
         </details>
       </div>
     </section>

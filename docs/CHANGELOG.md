@@ -2,6 +2,7 @@
 
 ## 2026-12-30
 
+- Todos os exemplos saíram da página. O preço subiu para a primeira seção, ao lado da chamada.
 - Página simplificada: uma oferta (R$ 297), três situações, um achado de exemplo e três dúvidas. Saíram a auditoria de R$ 690 (segue na conversa), o quadro "faz sentido / não faz sentido" e o gráfico do Quality Score.
 - Página em português refeita em `index.html` e `qabits.css`, com foco em founders e software houses.
 - Ofertas piloto de R$ 297 e R$ 690 no lugar do catálogo de cinco serviços.
