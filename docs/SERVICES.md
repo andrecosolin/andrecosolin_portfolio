@@ -15,7 +15,7 @@ Não aparece no site desde 2027-01-01. É oferecida na conversa.
 Única oferta mostrada no site.
 
 - Até três fluxos combinados.
-- Relatório priorizado, conversa de até 30 minutos e reteste dos críticos.
+- Relatório priorizado, dúvidas respondidas por escrito (WhatsApp ou e-mail) e reteste dos críticos.
 - Prazo de 3 dias úteis depois do acesso.
 - Pagamento: metade para começar e metade na entrega do relatório.
 - Garantia, mostrada no site: se não houver pelo menos três problemas reproduzíveis relevantes nos fluxos combinados, a segunda metade não é cobrada.

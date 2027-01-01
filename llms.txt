@@ -15,7 +15,7 @@ André é especialista em qualidade e testes. Não atua como desenvolvedor e nã
 Preço piloto. Pode mudar.
 
 - Brasil, R$ 690. Fora do Brasil, US$ 149.
-- Até três fluxos, relatório priorizado, conversa de 30 minutos e novo teste do que era crítico, em 3 dias úteis depois do acesso. Não inclui a correção.
+- Até três fluxos, relatório priorizado, dúvidas respondidas por escrito e novo teste do que era crítico, em 3 dias úteis depois do acesso. Não inclui a correção.
 - Metade para começar e metade na entrega. Com menos de três problemas reproduzíveis relevantes nos fluxos combinados, a segunda metade não é cobrada.
 
 ## Experiência
