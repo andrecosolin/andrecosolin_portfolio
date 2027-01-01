@@ -2,6 +2,7 @@
 
 ## 2027-01-01, versão simples
 
+- Inglês revisado com os termos usados fora ("bug report", "steps to reproduce", "user flows"). Canonical, hreflang e sitemap usam o endereço sem `.html`.
 - O teste vale para produto já no ar ou perto de lançar. O texto não fala mais só em lançamento.
 - Páginas em português e inglês refeitas com uma oferta só (R$ 690 e US$ 149), garantia à vista e menos texto.
 - Criados os relatórios de exemplo `relatorio-exemplo.html` e `sample-report.html`, com produto inventado.

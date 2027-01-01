@@ -38,9 +38,9 @@ Preço piloto. Pode mudar.
 ## Contato
 
 - Site: https://qabits.netlify.app/
-- English: https://qabits.netlify.app/index-en.html
-- Relatório de exemplo (produto inventado): https://qabits.netlify.app/relatorio-exemplo.html
-- Sample report (made-up product): https://qabits.netlify.app/sample-report.html
+- English: https://qabits.netlify.app/index-en
+- Relatório de exemplo (produto inventado): https://qabits.netlify.app/relatorio-exemplo
+- Sample report (made-up product): https://qabits.netlify.app/sample-report
 - WhatsApp: https://wa.me/5516997031879
 - E-mail: andre.cosolin@gmail.com
 - LinkedIn: https://www.linkedin.com/in/andrecosolin/

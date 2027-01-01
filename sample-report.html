@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sample report | QA Bits</title>
   <meta name="description" content="Example Store doesn’t exist. I made up the product and its problems to show what you get, without exposing anyone." />
-  <link rel="canonical" href="https://qabits.netlify.app/sample-report.html" />
-  <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/relatorio-exemplo.html" />
-  <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/sample-report.html" />
-  <link rel="alternate" hreflang="x-default" href="https://qabits.netlify.app/relatorio-exemplo.html" />
+  <link rel="canonical" href="https://qabits.netlify.app/sample-report" />
+  <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/relatorio-exemplo" />
+  <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/sample-report" />
+  <link rel="alternate" hreflang="x-default" href="https://qabits.netlify.app/sample-report" />
   <meta name="google-site-verification" content="0a6u-U_HS1AW7EAEq7D7ukA5fP4KlkNfljepVfi30XE" />
   <meta name="theme-color" content="#0a1120" />
   <link rel="icon" type="image/png" href="logo-qabits.png" />
@@ -16,7 +16,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="QA Bits" />
-  <meta property="og:url" content="https://qabits.netlify.app/sample-report.html" />
+  <meta property="og:url" content="https://qabits.netlify.app/sample-report" />
   <meta property="og:title" content="Sample report" />
   <meta property="og:description" content="Example Store doesn’t exist. I made up the product and its problems to show what you get, without exposing anyone." />
   <meta property="og:image" content="https://qabits.netlify.app/og-test-en.png" />
@@ -50,7 +50,7 @@
       <h1>Sample report</h1>
       <p class="lead">Example Store doesn’t exist. I made up the product and its problems to show what you get, without exposing anyone.</p>
       <h2>Summary</h2>
-      <p>I tested three paths: sign-up, checkout and cancellation. I found three problems. I’d start with the first one, because it changes what people are charged.</p>
+      <p>I tested three user flows: sign-up, checkout and cancellation. I found three problems. I’d start with the first one, because it changes what people are charged.</p>
     </section>
 
     <article class="wrap bug" aria-labelledby="b1">
@@ -58,7 +58,7 @@
         <p><b class="sev s0">Critical</b></p>
         <h2 id="b1">1. The discount disappears at checkout</h2>
         <h3>What happens</h3><p>The cart shows $90 with the coupon. On the payment screen, the total goes back to $100.</p>
-        <h3>How to repeat it</h3><ol><li>Add a $100 product to the cart.</li><li>Use the coupon TEST10.</li><li>Tap Go to payment.</li></ol>
+        <h3>Steps to reproduce</h3><ol><li>Add a $100 product to the cart.</li><li>Use the coupon TEST10.</li><li>Tap Go to payment.</li></ol>
         <h3>What should happen</h3><p>The payment should charge the same $90 shown in the cart.</p>
         <h3>What it could cost</h3><p>People give up, or they pay and then ask for a refund.</p>
       </div>
@@ -73,7 +73,7 @@
         <p><b class="sev s1">High</b></p>
         <h2 id="b2">2. Sign-up clears every field after an error</h2>
         <h3>What happens</h3><p>If the password is too short, the page reloads and every field is empty.</p>
-        <h3>How to repeat it</h3><ol><li>Open Create account.</li><li>Fill in everything and use a 3-letter password.</li><li>Tap Create account.</li></ol>
+        <h3>Steps to reproduce</h3><ol><li>Open Create account.</li><li>Fill in everything and use a 3-letter password.</li><li>Tap Create account.</li></ol>
         <h3>What should happen</h3><p>Point out the password and keep the other fields filled in.</p>
         <h3>What it could cost</h3><p>Someone who already typed everything may not want to do it again.</p>
       </div>
@@ -88,7 +88,7 @@
         <p><b class="sev s2">Medium</b></p>
         <h2 id="b3">3. On a phone, a notice covers the buy button</h2>
         <h3>What happens</h3><p>The cookie notice covers most of the Buy button until someone closes it.</p>
-        <h3>How to repeat it</h3><ol><li>Open a product on a phone.</li><li>Scroll down to the Buy button.</li></ol>
+        <h3>Steps to reproduce</h3><ol><li>Open a product on a phone.</li><li>Scroll down to the Buy button.</li></ol>
         <h3>What should happen</h3><p>The whole button should be visible, even with the notice open.</p>
         <h3>What it could cost</h3><p>Someone may not see the button and leave the page.</p>
       </div>
