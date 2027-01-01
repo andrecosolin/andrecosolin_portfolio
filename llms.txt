@@ -1,11 +1,12 @@
 # QA Bits
 
-> Serviço independente de André Cosolin, QA sênior. Ele testa sites e apps antes do lançamento e entrega a lista do que está quebrado, com print e como repetir.
+> Serviço independente de André Cosolin, QA sênior. Ele testa sites e apps, já no ar ou perto de lançar, e entrega a lista do que está quebrado, com print e como repetir.
 
 André é especialista em qualidade e testes. Não atua como desenvolvedor e não executa as correções. Usa IA como ferramenta de apoio.
 
 ## Para quem
 
+- Donos de sites, sistemas e apps que já estão no ar.
 - Founders que construíram um produto com IA e estão para cobrar, lançar ou mostrar para um cliente.
 - Software houses e estúdios que querem um olhar independente antes da entrega.
 
