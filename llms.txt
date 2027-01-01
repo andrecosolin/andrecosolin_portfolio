@@ -1,6 +1,6 @@
 # QA Bits
 
-> Serviço independente de André Cosolin, QA sênior. Ele usa um produto digital como um cliente usaria e mostra, com prova, o que pode custar venda, cliente, dinheiro ou reputação antes de cobrar, lançar ou entregar.
+> Serviço independente de André Cosolin, QA sênior. Ele testa o caminho do cadastro ao pagamento antes da próxima versão e mostra com print o que pode custar venda.
 
 André é especialista em qualidade e testes. Não atua como desenvolvedor e não executa as correções. Usa IA como ferramenta de apoio.
 
@@ -9,10 +9,11 @@ André é especialista em qualidade e testes. Não atua como desenvolvedor e nã
 - Founders que construíram um produto com IA e estão para cobrar, lançar ou mostrar para um cliente.
 - Software houses e estúdios que querem um olhar independente antes da entrega.
 
-## Oferta piloto
+## Ofertas piloto
 
 Preço de lançamento, definido em 30/12/2026. Pode mudar.
 
+- Teste completo, R$ 690: até três fluxos, relatório priorizado, conversa de 30 minutos e novo teste do que era crítico, em 3 dias úteis depois do acesso. Metade para começar e metade na entrega.
 - Um fluxo crítico testado de ponta a ponta, R$ 297: relatório curto, em 2 dias úteis depois do acesso. Não inclui a correção nem reteste completo.
 
 ## Experiência
@@ -20,6 +21,11 @@ Preço de lançamento, definido em 30/12/2026. Pode mudar.
 - Mais de 5 anos em QA.
 - Pagamentos em maquininhas Android usadas no Brasil, no Chile e na Argentina.
 - E-commerce de alto volume.
+
+## Dezembro de 2026
+
+- 16 sistemas testados, problema em 10, 37 pontos, 13 críticos ou altos.
+- Referência de teste: Miguel, do Study Quest, corrigiu os quatro pontos apontados. Não é cliente pagante.
 
 ## Limites
 

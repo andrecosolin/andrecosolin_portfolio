@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01
+
+- Página em português refeita: a oferta passa a ser o caminho do dinheiro antes da próxima versão, com R$ 690 primeiro e R$ 297 como entrada.
+- Entraram os números de dezembro de 2026, contados no QA Hub sem o Fumpi, e o Miguel, do Study Quest, como referência de teste.
+- Visual escuro igual à retrospectiva do @qa.bits, em `home.css`, e nova imagem de compartilhamento `og-qabits-home.png`. A página em inglês segue com `qabits.css`.
+
 ## 2026-12-30
 
 - Visual dos anos 90: janela, botão em relevo e letra Arimo (desenho da Arial). A letra de pixel foi testada e descartada por atrapalhar a leitura. As letras Q e A aparecem em bits. Rodapé só com o nome e os links.

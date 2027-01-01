@@ -4,21 +4,21 @@ Ofertas piloto aprovadas por André em 2026-12-30. São preços de lançamento, 
 
 ## Um fluxo crítico: R$ 297
 
-Única oferta mostrada no site.
+Opção de entrada, mostrada no site depois do completo.
 
 - Relatório curto.
 - Prazo de 2 dias úteis depois do acesso.
 - Sem conversa longa e sem reteste completo.
 
-## Auditoria completa: R$ 690
+## Teste completo: R$ 690
 
-Não aparece no site. É oferecida na conversa, a quem precisa de mais de um fluxo.
+Primeira oferta mostrada no site desde 2027-01-01.
 
 - Até três fluxos combinados.
 - Relatório priorizado, conversa de até 30 minutos e reteste dos críticos.
 - Prazo de 3 dias úteis depois do acesso.
 - Pagamento: metade para começar e metade na entrega do relatório.
-- Garantia: se não houver pelo menos três problemas reproduzíveis relevantes nos fluxos combinados, a segunda metade não é cobrada.
+- Garantia (não aparece no site): se não houver pelo menos três problemas reproduzíveis relevantes nos fluxos combinados, a segunda metade não é cobrada.
 
 ## Limites
 
