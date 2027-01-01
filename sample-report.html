@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sample report | QA Bits</title>
+  <meta name="description" content="Example Store doesn’t exist. I made up the product and its problems to show what you get, without exposing anyone." />
+  <link rel="canonical" href="https://qabits.netlify.app/sample-report.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/relatorio-exemplo.html" />
+  <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/sample-report.html" />
+  <link rel="alternate" hreflang="x-default" href="https://qabits.netlify.app/relatorio-exemplo.html" />
+  <meta name="google-site-verification" content="0a6u-U_HS1AW7EAEq7D7ukA5fP4KlkNfljepVfi30XE" />
+  <meta name="theme-color" content="#0a1120" />
+  <link rel="icon" type="image/png" href="logo-qabits.png" />
+  <link rel="apple-touch-icon" href="logo-qabits.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="QA Bits" />
+  <meta property="og:url" content="https://qabits.netlify.app/sample-report.html" />
+  <meta property="og:title" content="Sample report" />
+  <meta property="og:description" content="Example Store doesn’t exist. I made up the product and its problems to show what you get, without exposing anyone." />
+  <meta property="og:image" content="https://qabits.netlify.app/og-test-en.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="QA Bits: I test your website or app before you launch." />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="home.css" />
+
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="top wrap">
+    <a class="brand" href="index-en.html" aria-label="QA Bits, Back to the home page">
+      <img src="logo-qabits.png" width="40" height="40" alt="" />
+      <span>QA Bits</span>
+    </a>
+    <a class="lang" href="relatorio-exemplo.html" lang="pt-BR" hreflang="pt-BR">Português</a>
+  </header>
+
+  <main id="content" tabindex="-1">
+
+    <section class="wrap rhead">
+      <h1>Sample report</h1>
+      <p class="lead">Example Store doesn’t exist. I made up the product and its problems to show what you get, without exposing anyone.</p>
+      <h2>Summary</h2>
+      <p>I tested three paths: sign-up, checkout and cancellation. I found three problems. I wouldn’t launch before fixing the first one.</p>
+    </section>
+
+    <article class="wrap bug" aria-labelledby="b1">
+      <div>
+        <p><b class="sev s0">Critical</b></p>
+        <h2 id="b1">1. The discount disappears at checkout</h2>
+        <h3>What happens</h3><p>The cart shows $90 with the coupon. On the payment screen, the total goes back to $100.</p>
+        <h3>How to repeat it</h3><ol><li>Add a $100 product to the cart.</li><li>Use the coupon TEST10.</li><li>Tap Go to payment.</li></ol>
+        <h3>What should happen</h3><p>The payment should charge the same $90 shown in the cart.</p>
+        <h3>What it could cost</h3><p>People give up, or they pay and then ask for a refund.</p>
+      </div>
+      <figure>
+        <div class="shots" role="img" aria-label="Drawing of two screens: the cart shows $90 and the payment shows $100."><div class="scr"><b>Cart</b><span>Total with coupon</span><strong>$90</strong></div><div class="scr"><b>Payment</b><span>Total to pay</span><strong class="bad">$100</strong></div></div>
+        <figcaption>In a real report, this is a screenshot of your product.</figcaption>
+      </figure>
+    </article>
+
+    <article class="wrap bug" aria-labelledby="b2">
+      <div>
+        <p><b class="sev s1">High</b></p>
+        <h2 id="b2">2. Sign-up clears every field after an error</h2>
+        <h3>What happens</h3><p>If the password is too short, the page reloads and every field is empty.</p>
+        <h3>How to repeat it</h3><ol><li>Open Create account.</li><li>Fill in everything and use a 3-letter password.</li><li>Tap Create account.</li></ol>
+        <h3>What should happen</h3><p>Point out the password and keep the other fields filled in.</p>
+        <h3>What it could cost</h3><p>Someone who already typed everything may not want to do it again.</p>
+      </div>
+      <figure>
+        <div class="shots" role="img" aria-label="Drawing of the sign-up form with empty fields and the message Check your details and try again."><div class="scr"><b>Create account</b><span>Name</span><i></i><span>Email</span><i></i><span>Password</span><i></i><em>Check your details and try again.</em></div></div>
+        <figcaption>In a real report, this is a screenshot of your product.</figcaption>
+      </figure>
+    </article>
+
+    <article class="wrap bug" aria-labelledby="b3">
+      <div>
+        <p><b class="sev s2">Medium</b></p>
+        <h2 id="b3">3. On a phone, a notice covers the buy button</h2>
+        <h3>What happens</h3><p>The cookie notice covers most of the Buy button until someone closes it.</p>
+        <h3>How to repeat it</h3><ol><li>Open a product on a phone.</li><li>Scroll down to the Buy button.</li></ol>
+        <h3>What should happen</h3><p>The whole button should be visible, even with the notice open.</p>
+        <h3>What it could cost</h3><p>Someone may not see the button and leave the page.</p>
+      </div>
+      <figure>
+        <div class="shots" role="img" aria-label="Drawing of a phone screen with the cookie notice covering most of the Buy button."><div class="scr"><b>T-shirt</b><strong>$100</strong><u>Buy</u><em class="over">We use cookies on this site. Close</em></div></div>
+        <figcaption>In a real report, this is a screenshot of your product.</figcaption>
+      </figure>
+    </article>
+
+    <section class="wrap rhead">
+      <h2>What was left out</h2>
+      <p>Load, security and any screens we didn’t agree on. The report always says what wasn’t tested.</p>
+    </section>
+
+    <section class="close" aria-labelledby="t-end">
+      <div class="wrap">
+        <h2 id="t-end">Want one of these for your product?</h2>
+        <p>Send me the link. I’ll take a look and tell you if it fits this test.</p>
+        <a class="btn" href="mailto:andre.cosolin@gmail.com?subject=Test%20my%20product&amp;body=Hi%20Andr%C3%A9%2C%0A%0AHere%20is%20the%20link%20to%20my%20product%3A%20">Email me your link</a><p class="addr">andre.cosolin@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>QA Bits</p>
+    <p><a href="mailto:andre.cosolin@gmail.com">Email</a> <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+  </footer>
+</body>
+</html>

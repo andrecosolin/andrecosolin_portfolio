@@ -1,6 +1,6 @@
 # QA Bits
 
-> Serviço independente de André Cosolin, QA sênior. Ele testa o caminho do cadastro ao pagamento antes da próxima versão e mostra com print o que pode custar venda.
+> Serviço independente de André Cosolin, QA sênior. Ele testa sites e apps antes do lançamento e entrega a lista do que está quebrado, com print e como repetir.
 
 André é especialista em qualidade e testes. Não atua como desenvolvedor e não executa as correções. Usa IA como ferramenta de apoio.
 
@@ -9,12 +9,13 @@ André é especialista em qualidade e testes. Não atua como desenvolvedor e nã
 - Founders que construíram um produto com IA e estão para cobrar, lançar ou mostrar para um cliente.
 - Software houses e estúdios que querem um olhar independente antes da entrega.
 
-## Ofertas piloto
+## Oferta piloto
 
-Preço de lançamento, definido em 30/12/2026. Pode mudar.
+Preço piloto. Pode mudar.
 
-- Teste completo, R$ 690: até três fluxos, relatório priorizado, conversa de 30 minutos e novo teste do que era crítico, em 3 dias úteis depois do acesso. Metade para começar e metade na entrega.
-- Um fluxo crítico testado de ponta a ponta, R$ 297: relatório curto, em 2 dias úteis depois do acesso. Não inclui a correção nem reteste completo.
+- Brasil, R$ 690. Fora do Brasil, US$ 149.
+- Até três fluxos, relatório priorizado, conversa de 30 minutos e novo teste do que era crítico, em 3 dias úteis depois do acesso. Não inclui a correção.
+- Metade para começar e metade na entrega. Com menos de três problemas reproduzíveis relevantes nos fluxos combinados, a segunda metade não é cobrada.
 
 ## Experiência
 
@@ -37,6 +38,8 @@ Preço de lançamento, definido em 30/12/2026. Pode mudar.
 
 - Site: https://qabits.netlify.app/
 - English: https://qabits.netlify.app/index-en.html
+- Relatório de exemplo (produto inventado): https://qabits.netlify.app/relatorio-exemplo.html
+- Sample report (made-up product): https://qabits.netlify.app/sample-report.html
 - WhatsApp: https://wa.me/5516997031879
 - E-mail: andre.cosolin@gmail.com
 - LinkedIn: https://www.linkedin.com/in/andrecosolin/

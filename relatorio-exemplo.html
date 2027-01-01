@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Relatório de exemplo | QA Bits</title>
+  <meta name="description" content="A Loja Exemplo não existe. Inventei o produto e os problemas para mostrar como é a entrega, sem expor ninguém." />
+  <link rel="canonical" href="https://qabits.netlify.app/relatorio-exemplo.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/relatorio-exemplo.html" />
+  <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/sample-report.html" />
+  <link rel="alternate" hreflang="x-default" href="https://qabits.netlify.app/relatorio-exemplo.html" />
+  <meta name="google-site-verification" content="0a6u-U_HS1AW7EAEq7D7ukA5fP4KlkNfljepVfi30XE" />
+  <meta name="theme-color" content="#0a1120" />
+  <link rel="icon" type="image/png" href="logo-qabits.png" />
+  <link rel="apple-touch-icon" href="logo-qabits.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="QA Bits" />
+  <meta property="og:url" content="https://qabits.netlify.app/relatorio-exemplo.html" />
+  <meta property="og:title" content="Relatório de exemplo" />
+  <meta property="og:description" content="A Loja Exemplo não existe. Inventei o produto e os problemas para mostrar como é a entrega, sem expor ninguém." />
+  <meta property="og:image" content="https://qabits.netlify.app/og-teste.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="QA Bits: Eu testo seu site ou app antes do lançamento." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="home.css" />
+
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="top wrap">
+    <a class="brand" href="./" aria-label="QA Bits, Voltar para o início">
+      <img src="logo-qabits.png" width="40" height="40" alt="" />
+      <span>QA Bits</span>
+    </a>
+    <a class="lang" href="sample-report.html" lang="en" hreflang="en">English</a>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <section class="wrap rhead">
+      <h1>Relatório de exemplo</h1>
+      <p class="lead">A Loja Exemplo não existe. Inventei o produto e os problemas para mostrar como é a entrega, sem expor ninguém.</p>
+      <h2>Resumo</h2>
+      <p>Testei três caminhos: criar conta, comprar e cancelar. Achei três problemas. Eu não lançaria antes de corrigir o primeiro.</p>
+    </section>
+
+    <article class="wrap bug" aria-labelledby="b1">
+      <div>
+        <p><b class="sev s0">Crítico</b></p>
+        <h2 id="b1">1. O desconto some na hora de pagar</h2>
+        <h3>O que acontece</h3><p>O carrinho mostra R$ 90 com o cupom. Na tela de pagamento, o valor volta para R$ 100.</p>
+        <h3>Como repetir</h3><ol><li>Coloque um produto de R$ 100 no carrinho.</li><li>Use o cupom TESTE10.</li><li>Toque em Ir para o pagamento.</li></ol>
+        <h3>O que deveria acontecer</h3><p>O pagamento cobrar os mesmos R$ 90 do carrinho.</p>
+        <h3>O que pode custar</h3><p>A pessoa desiste, ou paga e depois pede o dinheiro de volta.</p>
+      </div>
+      <figure>
+        <div class="shots" role="img" aria-label="Desenho das duas telas: o carrinho mostra R$ 90 e o pagamento mostra R$ 100."><div class="scr"><b>Carrinho</b><span>Total com cupom</span><strong>R$ 90</strong></div><div class="scr"><b>Pagamento</b><span>Total a pagar</span><strong class="bad">R$ 100</strong></div></div>
+        <figcaption>No relatório de verdade, aqui entra o print da sua tela.</figcaption>
+      </figure>
+    </article>
+
+    <article class="wrap bug" aria-labelledby="b2">
+      <div>
+        <p><b class="sev s1">Alto</b></p>
+        <h2 id="b2">2. O cadastro apaga tudo quando dá erro</h2>
+        <h3>O que acontece</h3><p>Se a senha é curta demais, a página recarrega e todos os campos ficam vazios.</p>
+        <h3>Como repetir</h3><ol><li>Abra Criar conta.</li><li>Preencha tudo e use uma senha de 3 letras.</li><li>Toque em Criar conta.</li></ol>
+        <h3>O que deveria acontecer</h3><p>Avisar sobre a senha e manter o resto preenchido.</p>
+        <h3>O que pode custar</h3><p>Quem já digitou tudo pode não querer digitar de novo.</p>
+      </div>
+      <figure>
+        <div class="shots" role="img" aria-label="Desenho do cadastro com os campos vazios e a mensagem Confira os dados e tente de novo."><div class="scr"><b>Criar conta</b><span>Nome</span><i></i><span>E-mail</span><i></i><span>Senha</span><i></i><em>Confira os dados e tente de novo.</em></div></div>
+        <figcaption>No relatório de verdade, aqui entra o print da sua tela.</figcaption>
+      </figure>
+    </article>
+
+    <article class="wrap bug" aria-labelledby="b3">
+      <div>
+        <p><b class="sev s2">Médio</b></p>
+        <h2 id="b3">3. No celular, um aviso cobre o botão de comprar</h2>
+        <h3>O que acontece</h3><p>O aviso de cookies cobre quase todo o botão Comprar até alguém fechar.</p>
+        <h3>Como repetir</h3><ol><li>Abra um produto no celular.</li><li>Desça até o botão Comprar.</li></ol>
+        <h3>O que deveria acontecer</h3><p>O botão aparecer inteiro, mesmo com o aviso aberto.</p>
+        <h3>O que pode custar</h3><p>Alguém pode não ver o botão e sair da página.</p>
+      </div>
+      <figure>
+        <div class="shots" role="img" aria-label="Desenho da tela do celular com o aviso de cookies cobrindo quase todo o botão Comprar."><div class="scr"><b>Camiseta</b><strong>R$ 100</strong><u>Comprar</u><em class="over">Usamos cookies neste site. Fechar</em></div></div>
+        <figcaption>No relatório de verdade, aqui entra o print da sua tela.</figcaption>
+      </figure>
+    </article>
+
+    <section class="wrap rhead">
+      <h2>O que ficou de fora</h2>
+      <p>Carga, segurança e as telas que não foram combinadas. O relatório sempre diz o que não foi testado.</p>
+    </section>
+
+    <section class="close" aria-labelledby="t-end">
+      <div class="wrap">
+        <h2 id="t-end">Quer um desses do seu produto?</h2>
+        <p>Manda o link. Eu olho e te digo se cabe nesse teste.</p>
+        <a class="btn" href="https://wa.me/5516997031879?text=Oi%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits.%20O%20endere%C3%A7o%20do%20meu%20produto%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">Mandar o link no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>QA Bits</p>
+    <p><a href="mailto:andre.cosolin@gmail.com">E-mail</a> <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+  </footer>
+</body>
+</html>

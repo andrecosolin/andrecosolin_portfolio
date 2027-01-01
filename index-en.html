@@ -3,34 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>QA Bits | Test your product before you charge for it</title>
-  <meta name="description" content="André Cosolin, senior QA, uses your product the way a customer would and shows you what could cost you a sale. One flow for R$ 297, in 2 business days." />
+  <title>QA Bits | Website and app testing before you launch</title>
+  <meta name="description" content="Send the link and get a list of what’s broken in 3 business days, with screenshots and steps to repeat it. US$ 149. By André Cosolin, senior QA." />
   <link rel="canonical" href="https://qabits.netlify.app/index-en.html" />
   <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/" />
   <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/index-en.html" />
   <link rel="alternate" hreflang="x-default" href="https://qabits.netlify.app/" />
   <meta name="google-site-verification" content="0a6u-U_HS1AW7EAEq7D7ukA5fP4KlkNfljepVfi30XE" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#0a1120" />
   <link rel="icon" type="image/png" href="logo-qabits.png" />
   <link rel="apple-touch-icon" href="logo-qabits.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="QA Bits" />
   <meta property="og:url" content="https://qabits.netlify.app/index-en.html" />
-  <meta property="og:title" content="Is your product ready for someone to pay for it?" />
-  <meta property="og:description" content="An independent look before you charge, launch or deliver. By André Cosolin, senior QA." />
-  <meta property="og:image" content="https://qabits.netlify.app/og-qabits-en.png" />
+  <meta property="og:title" content="I test your website or app before you launch" />
+  <meta property="og:description" content="Send the link and get a list of what’s broken in 3 business days, with screenshots and steps to repeat it. US$ 149. By André Cosolin, senior QA." />
+  <meta property="og:image" content="https://qabits.netlify.app/og-test-en.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="QA Bits: is your product ready for someone to pay for it?" />
+  <meta property="og:image:alt" content="QA Bits: I test your website or app before you launch." />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="pt_BR" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="qabits.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="home.css" />
 
   <script type="application/ld+json">
   {
@@ -49,10 +49,10 @@
         "name": "QA Bits",
         "url": "https://qabits.netlify.app/index-en.html",
         "serviceType": "Independent testing of digital products",
-        "description": "Testing of critical flows by a senior QA before you charge, launch or deliver, with a short report and reproducible evidence.",
+        "description": "Website and app testing by a senior QA before launch, with a report, screenshots and steps to repeat each problem.",
         "provider": { "@id": "https://qabits.netlify.app/#andre" },
         "offers": [
-          { "@type": "Offer", "name": "One critical flow (pilot price)", "price": "297.00", "priceCurrency": "BRL" }
+          { "@type": "Offer", "name": "Full test, up to three flows (pilot price)", "price": "149.00", "priceCurrency": "USD" }
         ]
       }
     ]
@@ -74,60 +74,66 @@
 
     <section class="hero wrap">
       <div>
-        <h1>Is your product ready for someone to pay for it?</h1>
-        <p class="lead">I test your website, system or app the way a customer would use it and show you, with proof, what to fix before you charge, launch or deliver.</p>
-        <a class="btn" href="https://wa.me/5516997031879?text=Hi%2C%20Andr%C3%A9.%20I%20saw%20the%20QA%20Bits%20website%20and%20would%20like%20to%20talk%20about%20a%20product%20I%20am%20about%20to%20charge%20for%2C%20launch%20or%20deliver." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
-        <p class="by">André Cosolin, senior QA. You talk to me, and I do the testing.</p>
+        <h1>I test your website or app before you launch</h1>
+        <p class="lead">You send the link. In 3 business days, you get a list of what’s broken, with screenshots and steps to repeat it.</p>
+        <a class="btn" href="mailto:andre.cosolin@gmail.com?subject=Test%20my%20product&amp;body=Hi%20Andr%C3%A9%2C%0A%0AHere%20is%20the%20link%20to%20my%20product%3A%20">Email me your link</a><p class="addr">andre.cosolin@gmail.com</p>
+        <p class="price"><strong>US$&nbsp;149</strong> <span>Half to start. If I find fewer than three relevant problems, you don’t pay the other half.</span></p>
       </div>
-      <div class="desk">
-        <div class="window">
-        <h2 class="bar">One flow tested end to end</h2>
-        <div class="pane">
-        <p class="val">R$&nbsp;297</p>
-        <ul>
-          <li>You choose the path that cannot fail, such as signing up and paying.</li>
-          <li>You get a short report, most serious problems first.</li>
-          <li>Ready 2 business days after I get access.</li>
+      <div class="sample">
+        <p class="cap"><b>Sample report</b> <span>Made-up product</span></p>
+        <ul><li><b class="sev s0">Critical</b><span>The discount disappears at checkout</span></li><li><b class="sev s1">High</b><span>Sign-up clears every field after an error</span></li><li><b class="sev s2">Medium</b><span>On a phone, a notice covers the buy button</span></li></ul>
+        <a class="more" href="sample-report.html">See a sample report</a>
+      </div>
+    </section>
+
+    <section class="wrap block duo" aria-labelledby="t-inc">
+      <h2 id="t-inc">What you get</h2>
+      <div>
+        <ul class="get">
+          <li>A test of up to three paths, such as sign-up, checkout and cancellation.</li>
+          <li>A report with the most urgent problems first.</li>
+          <li>A 30-minute call to go over your questions.</li>
+          <li>A second test of the critical problems after you fix them.</li>
         </ul>
-        <p class="out">Pilot price, in Brazilian reais. Fixing the problems and retesting afterwards are not included.</p>
-        </div>
+        <p class="note">The 3 days start when I get access. A relevant problem is one that can be repeated and gets in the way of signing up, using or paying, within what we agreed to test. This is a pilot price, and the fixes stay with whoever runs your product.</p>
+      </div>
+    </section>
+
+    <section class="wrap block duo" aria-labelledby="t-who">
+      <h2 id="t-who">Who does the testing</h2>
+      <div class="bio">
+        <p>I’m André Cosolin, a senior QA in Brazil with more than 5 years in the field. I’ve tested payments on card machines used in Brazil, Chile and Argentina, and purchases in high-volume e&#8209;commerce.</p>
+        <p>In December I tested 16 products and found problems in 10. Miguel, from Study Quest, fixed the four I reported and agreed to be named here. Miguel is not a paying client.</p>
+        <p>I use AI to save time. I’m the one who decides what counts as a problem.</p>
+        <p><a class="more" href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">See my background on LinkedIn</a></p>
+        <div class="faq">
+        <details>
+          <summary>What access do you need?</summary>
+          <p>The link and a test account. I use made-up data. I don’t need your code or your password.</p>
+        </details>
+        <details>
+          <summary>How do you test payments?</summary>
+          <p>Only in a test environment, with test cards. If you don’t have one yet, we agree beforehand how far I can go.</p>
+        </details>
+        <details>
+          <summary>After the test, can I say there are no bugs?</summary>
+          <p>No. I test what we agreed, in the version available that day. It lowers the risk of surprises, but it doesn’t guarantee a perfect product. It isn’t a security test either.</p>
+        </details>
         </div>
       </div>
     </section>
 
-    <!-- The letters Q and A in ASCII: 01010001 01000001 -->
-    <div class="wrap"><div class="bits" aria-hidden="true"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
-
-    <section class="wrap about" aria-labelledby="t-who">
-      <div>
-        <h2 id="t-who">Who does the testing</h2>
-        <p>I’m André Cosolin, with more than 5 years in QA. I have tested payments on card machines used in Brazil, Chile and Argentina, and purchases in high-volume e‑commerce.</p>
-        <p>I use AI to save time. Deciding what counts as a problem is still up to me.</p>
-        <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">See my background on LinkedIn</a></p>
-      </div>
-      <div class="faq">
-        <details>
-          <summary>What access do you need?</summary>
-          <p>The same a customer would have: the product’s address and a test account. I don’t need the code or your personal password.</p>
-        </details>
-        <details>
-          <summary>Will you touch my customers’ data?</summary>
-          <p>The test uses made-up data. If any real data shows up, I tell you and keep it out of the report.</p>
-        </details>
-        <details>
-          <summary>How do you test payments without charging anyone?</summary>
-          <p>In your payment provider’s test environment, with test cards. If it isn’t set up, we agree beforehand how far I can go. I never make a real charge without your permission.</p>
-        </details>
-        <details>
-          <summary>After the test, can I say there are no bugs?</summary>
-          <p>No. I test the agreed flow, in the version available at that time. That lowers the risk of surprises, but it doesn’t remove every bug or replace a security test.</p>
-        </details>
+    <section class="close" aria-labelledby="t-end">
+      <div class="wrap">
+        <h2 id="t-end">About to launch or start charging?</h2>
+        <p>Send me the link. I’ll take a look and tell you if it fits this test.</p>
+        <a class="btn" href="mailto:andre.cosolin@gmail.com?subject=Test%20my%20product&amp;body=Hi%20Andr%C3%A9%2C%0A%0AHere%20is%20the%20link%20to%20my%20product%3A%20">Email me your link</a><p class="addr">andre.cosolin@gmail.com</p>
       </div>
     </section>
   </main>
 
   <footer class="wrap foot">
-    <p class="mark">QA Bits</p>
+    <p>QA Bits</p>
     <p><a href="mailto:andre.cosolin@gmail.com">Email</a> <a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <a href="https://www.instagram.com/qa.bits/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
   </footer>
 </body>

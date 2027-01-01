@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>QA Bits | Teste seu produto antes de cobrar por ele</title>
-  <meta name="description" content="Em dezembro testei 16 sistemas e achei problema em 10. Testo o caminho do cadastro ao pagamento e mostro com print o que pode custar venda." />
+  <title>QA Bits | Teste de site e app antes do lançamento</title>
+  <meta name="description" content="Você manda o link e recebe em 3 dias úteis a lista do que está quebrado, com print e como repetir. R$ 690. Por André Cosolin, QA sênior." />
   <link rel="canonical" href="https://qabits.netlify.app/" />
   <link rel="alternate" hreflang="pt-BR" href="https://qabits.netlify.app/" />
   <link rel="alternate" hreflang="en" href="https://qabits.netlify.app/index-en.html" />
@@ -17,12 +17,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="QA Bits" />
   <meta property="og:url" content="https://qabits.netlify.app/" />
-  <meta property="og:title" content="Teste seu produto antes de cobrar por ele" />
-  <meta property="og:description" content="Em dezembro testei 16 sistemas e achei problema em 10. André Cosolin, QA sênior." />
-  <meta property="og:image" content="https://qabits.netlify.app/og-qabits-home.png" />
+  <meta property="og:title" content="Eu testo seu site ou app antes do lançamento" />
+  <meta property="og:description" content="Você manda o link e recebe em 3 dias úteis a lista do que está quebrado, com print e como repetir. R$ 690. Por André Cosolin, QA sênior." />
+  <meta property="og:image" content="https://qabits.netlify.app/og-teste.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="QA Bits: teste seu produto antes de cobrar por ele. 16 sistemas testados em dezembro, problema em 10." />
+  <meta property="og:image:alt" content="QA Bits: Eu testo seu site ou app antes do lançamento." />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -49,11 +49,10 @@
         "name": "QA Bits",
         "url": "https://qabits.netlify.app/",
         "serviceType": "Teste independente de produtos digitais",
-        "description": "Teste do caminho do cadastro ao pagamento, feito por um QA sênior antes de cobrar ou lançar, com relatório e prints.",
+        "description": "Teste de sites e apps feito por um QA sênior antes do lançamento, com relatório, prints e passos para repetir.",
         "provider": { "@id": "https://qabits.netlify.app/#andre" },
         "offers": [
-          { "@type": "Offer", "name": "Teste completo, até três fluxos (preço piloto)", "price": "690.00", "priceCurrency": "BRL" },
-          { "@type": "Offer", "name": "Um fluxo crítico (preço piloto)", "price": "297.00", "priceCurrency": "BRL" }
+          { "@type": "Offer", "name": "Teste completo, até três fluxos (preço piloto)", "price": "690.00", "priceCurrency": "BRL" }
         ]
       }
     ]
@@ -75,73 +74,42 @@
 
     <section class="hero wrap">
       <div>
-        <h1>Teste seu produto antes de cobrar por ele</h1>
-        <p class="data">Em dezembro testei 16 sistemas. Achei problema em 10. Foram 37 pontos, 13 deles críticos ou altos.</p>
-        <p class="scene">Em um deles, a proposta foi assinada por um valor e a fatura saiu por outro. Nenhum aviso na tela. E no seu sistema, alguém já conferiu?</p>
-        <a class="btn" href="https://wa.me/5516997031879?text=Oi%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits.%20O%20endere%C3%A7o%20do%20meu%20produto%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+        <h1>Eu testo seu site ou app antes do lançamento</h1>
+        <p class="lead">Você manda o link. Em 3 dias úteis, recebe a lista do que está quebrado, com print e como repetir.</p>
+        <a class="btn" href="https://wa.me/5516997031879?text=Oi%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits.%20O%20endere%C3%A7o%20do%20meu%20produto%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">Mandar o link no WhatsApp</a>
+        <p class="price"><strong>R$&nbsp;690</strong> <span>Metade para começar. Se eu achar menos de três problemas relevantes, a outra metade não é cobrada.</span></p>
       </div>
-      <div>
-        <div class="month" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i></div>
-        <p class="key">Cada quadrado é um sistema testado em dezembro. Nos 10 verdes, achei problema.</p>
+      <div class="sample">
+        <p class="cap"><b>Exemplo de relatório</b> <span>Produto inventado</span></p>
+        <ul><li><b class="sev s0">Crítico</b><span>O desconto some na hora de pagar</span></li><li><b class="sev s1">Alto</b><span>O cadastro apaga tudo quando dá erro</span></li><li><b class="sev s2">Médio</b><span>No celular, um aviso cobre o botão de comprar</span></li></ul>
+        <a class="more" href="relatorio-exemplo.html">Ver um relatório de exemplo</a>
       </div>
     </section>
 
-    <div class="wrap">
-      <div class="proof">
-        <p>O Miguel, do Study Quest, corrigiu os quatro pontos que apontei e autorizou citar o nome dele como referência do meu teste.</p>
-        <p>Ele não é cliente pagante. Eu testei por conta própria e mandei o que achei.</p>
+    <section class="wrap block duo" aria-labelledby="t-inc">
+      <h2 id="t-inc">O que você recebe</h2>
+      <div>
+        <ul class="get">
+          <li>Teste de até três caminhos, como cadastro, compra e cancelamento.</li>
+          <li>Relatório com o mais urgente primeiro.</li>
+          <li>Conversa de 30 minutos para tirar dúvidas.</li>
+          <li>Novo teste do que era crítico, depois que você corrigir.</li>
+        </ul>
+        <p class="note">Os 3 dias contam a partir do acesso. Problema relevante é o que dá para repetir e atrapalha alguém a entrar, usar ou pagar, dentro do que foi combinado. O preço é piloto, e a correção fica com quem cuida do sistema.</p>
       </div>
-    </div>
-
-    <section class="wrap block" aria-labelledby="t-preco">
-      <div class="intro">
-        <h2 id="t-preco">O caminho do dinheiro, testado antes da próxima versão</h2>
-        <p>É o trecho que vai do cadastro até o pagamento. Entro no sistema, faço cadastro, uso as telas principais e tento pagar. Erro de propósito, volto, e mostro com print o que pode custar venda.</p>
-        <p>Pensa no seu: alguém paga e não recebe. Ou o cadastro sai do ar no dia em que o site anuncia teste grátis. Quem descobre primeiro, você ou quem ia comprar?</p>
-      </div>
-      <div class="prices">
-        <div class="plan full">
-          <h3>Teste completo</h3>
-          <p class="val">R$&nbsp;690</p>
-          <ul>
-            <li>Até três fluxos, como cadastro, compra e cancelamento.</li>
-            <li>Relatório com o mais urgente primeiro.</li>
-            <li>Conversa de 30 minutos para tirar dúvidas.</li>
-            <li>Você corrige o que era crítico e eu testo de novo.</li>
-            <li>Pronto em 3 dias úteis depois do acesso.</li>
-            <li>Metade para começar, metade na entrega.</li>
-          </ul>
-        </div>
-        <div class="plan">
-          <h3>Um fluxo crítico</h3>
-          <p class="val">R$&nbsp;297</p>
-          <ul>
-            <li>Você escolhe o caminho que não pode falhar.</li>
-            <li>Relatório curto, em 2 dias úteis depois do acesso.</li>
-            <li>Não inclui correção nem um novo teste depois dela.</li>
-          </ul>
-        </div>
-      </div>
-      <p class="cost">Uma fatura errada custa a diferença, uma conversa chata e, às vezes, o cliente. Você sabe quanto vale uma venda sua. Compara com isso.</p>
-      <a class="btn" href="https://wa.me/5516997031879?text=Oi%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits.%20O%20endere%C3%A7o%20do%20meu%20produto%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
-      <p class="note">Os dois preços são piloto. Eu aponto o problema, e quem corrige é quem cuida do sistema.</p>
     </section>
 
-    <section class="wrap block about" aria-labelledby="t-quem">
-      <div>
-        <h2 id="t-quem">Quem testa</h2>
+    <section class="wrap block duo" aria-labelledby="t-who">
+      <h2 id="t-who">Quem testa</h2>
+      <div class="bio">
         <p>Sou André Cosolin, QA sênior, com mais de 5 anos na área. Já testei pagamentos em maquininhas no Brasil, no Chile e na Argentina, e compras em e&#8209;commerce de alto volume.</p>
+        <p>Em dezembro testei 16 sistemas e achei problema em 10. Miguel, do Study Quest, corrigiu os quatro pontos que apontei e me autorizou a contar isso aqui. Não é cliente pagante.</p>
         <p>Uso IA para ganhar tempo. Quem decide o que é problema sou eu.</p>
-        <p><a href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">Veja meu histórico no LinkedIn</a></p>
-      </div>
-      <div class="faq">
+        <p><a class="more" href="https://www.linkedin.com/in/andrecosolin/" target="_blank" rel="noopener noreferrer">Veja meu histórico no LinkedIn</a></p>
+        <div class="faq">
         <details>
           <summary>De que acesso você precisa?</summary>
-          <p>Do endereço do produto e de uma conta de teste. Não peço o código nem a sua senha.</p>
-        </details>
-        <details>
-          <summary>Você mexe nos dados de quem já usa?</summary>
-          <p>Não. Trabalho com dados fictícios. Se algum dado real aparecer na tela, eu te aviso e ele não entra no relatório.</p>
+          <p>Do link e de uma conta de teste. Uso dados fictícios. Não peço o código nem a sua senha.</p>
         </details>
         <details>
           <summary>Como você testa o pagamento?</summary>
@@ -151,14 +119,15 @@
           <summary>Depois do teste, dá para dizer que não há erros?</summary>
           <p>Não. Eu testo o que foi combinado, na versão daquele dia. Isso diminui o risco de surpresa, mas não garante perfeição. Também não é um teste de segurança.</p>
         </details>
+        </div>
       </div>
     </section>
 
-    <section class="close" aria-labelledby="t-fim">
+    <section class="close" aria-labelledby="t-end">
       <div class="wrap">
-        <h2 id="t-fim">Vai lançar ou começar a cobrar?</h2>
-        <p>Manda o endereço do produto no WhatsApp que eu te digo se cabe no teste fechado.</p>
-        <a class="btn" href="https://wa.me/5516997031879?text=Oi%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits.%20O%20endere%C3%A7o%20do%20meu%20produto%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+        <h2 id="t-end">Vai lançar ou começar a cobrar?</h2>
+        <p>Manda o link. Eu olho e te digo se cabe nesse teste.</p>
+        <a class="btn" href="https://wa.me/5516997031879?text=Oi%2C%20Andr%C3%A9.%20Vi%20o%20site%20da%20QA%20Bits.%20O%20endere%C3%A7o%20do%20meu%20produto%20%C3%A9%3A%20" target="_blank" rel="noopener noreferrer">Mandar o link no WhatsApp</a>
       </div>
     </section>
   </main>
